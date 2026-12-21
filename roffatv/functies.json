@@ -1,7 +1,19 @@
 {
- "version": "1.0.531",
+ "version": "1.0.532",
  "updated": "2026-12-21",
  "changes": [
+  {
+   "v": "1.0.532",
+   "date": "2026-12-21",
+   "nl": [
+    "Synchroniseren vanaf de website: knop Nu synchroniseren voor alle toestellen, of per toestel.",
+    "Wijzigingen op de website en op andere toestellen komen meteen door op toestellen die online zijn."
+   ],
+   "en": [
+    "Sync from the website: Sync now button for all devices, or per device.",
+    "Changes on the website and on other devices reach online devices right away."
+   ]
+  },
   {
    "v": "1.0.531",
    "nl": [
@@ -467,6 +479,10 @@
     {
      "nl": "Zenders, groepen, playlists en EPG beheren op de website.",
      "en": "Manage channels, groups, playlists and EPG on the website."
+    },
+    {
+     "nl": "Wijzigingen komen meteen door op toestellen die online zijn; synchroniseren kan ook vanaf de website.",
+     "en": "Changes reach online devices right away; you can also start a sync from the website."
     },
     {
      "nl": "Thema en taal kiezen op de website; je toestellen nemen het over.",
