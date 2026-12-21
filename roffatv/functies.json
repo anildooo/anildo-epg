@@ -1,0 +1,486 @@
+{
+ "version": "1.0.531",
+ "updated": "2026-12-21",
+ "changes": [
+  {
+   "v": "1.0.531",
+   "nl": [
+    "Website en app in jouw taal: de website volgt de taal van de app (6 talen), en de taal kies je ook op de website.",
+    "Nieuwe tab Functies op de website: wat er nieuw is per versie en het functieoverzicht.",
+    "Instellen via telefoon nu ook in het Duits, Frans en Spaans."
+   ],
+   "en": [
+    "Website and app in your language: the website follows the app language (6 languages), and you can also pick the language on the website.",
+    "New Functions tab on the website: what's new per version and the feature overview.",
+    "Set up via phone now also in German, French and Spanish."
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "v": "1.0.530",
+   "nl": [
+    "Thema kiezen op de website; je toestellen nemen het over.",
+    "Website: vaste tabknoppen, nieuwe tabvolgorde en je logo op de stadionposter.",
+    "Instellen via telefoon in dezelfde stijl, met tabs en je themakleuren.",
+    "Google Drive-sync verwijderd; synchroniseren gaat via je RoffaTV-account of wifi. Updates via Drive blijven."
+   ],
+   "en": [
+    "Pick a theme on the website; your devices take it over.",
+    "Website: fixed tab buttons, new tab order and your logo on the stadium poster.",
+    "Set up via phone in the same style, with tabs and your theme colours.",
+    "Google Drive sync removed; syncing goes through your RoffaTV account or Wi-Fi. Updates via Drive stay."
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "v": "1.0.529",
+   "nl": [
+    "Website in de stijl van Home, met tabknoppen en de themakleuren van je app."
+   ],
+   "en": [
+    "Website in the style of Home, with tab buttons and your app's theme colours."
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "v": "1.0.528",
+   "nl": [
+    "Back-uplijst zonder dubbele datum, in de app en op de website."
+   ],
+   "en": [
+    "Backup list without the date shown twice, in the app and on the website."
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "v": "1.0.527",
+   "nl": [
+    "Vanaf je telefoon een zender naar de tv sturen: cast-icoon in de speler of Afspelen op… in het zendermenu."
+   ],
+   "en": [
+    "Send a channel from your phone to the TV: cast icon in the player or Play on… in the channel menu."
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "v": "1.0.526",
+   "nl": [
+    "Zender op afstand openen vanaf de website, en online-status van je toestellen."
+   ],
+   "en": [
+    "Open a channel remotely from the website, and the online status of your devices."
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "v": "1.0.525",
+   "nl": [
+    "Eigen domein app.roffatv.com, privacyverklaring en account verwijderen."
+   ],
+   "en": [
+    "Own domain app.roffatv.com, privacy statement and account deletion."
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "v": "1.0.524",
+   "nl": [
+    "Playlists en EPG beheren op de website; inloggegevens versleuteld."
+   ],
+   "en": [
+    "Manage playlists and EPG on the website; login details encrypted."
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "v": "1.0.523",
+   "nl": [
+    "Zenders en groepen beheren op de website: verbergen, hernoemen, sorteren en favorieten."
+   ],
+   "en": [
+    "Manage channels and groups on the website: hide, rename, sort and favourites."
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "v": "1.0.522",
+   "nl": [
+    "Back-ups in je RoffaTV-account: dagelijks automatisch of zelf maken, en terugzetten."
+   ],
+   "en": [
+    "Backups in your RoffaTV account: automatic every day or made by hand, and restore."
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "v": "1.0.520",
+   "nl": [
+    "Bij Sync zie je of er via je RoffaTV-account of Google Drive gesynchroniseerd wordt."
+   ],
+   "en": [
+    "Sync shows whether syncing runs through your RoffaTV account or Google Drive."
+   ]
+  },
+  {
+   "v": "1.0.519",
+   "nl": [
+    "Synchroniseren via je RoffaTV-account."
+   ],
+   "en": [
+    "Sync through your RoffaTV account."
+   ]
+  },
+  {
+   "v": "1.0.518",
+   "nl": [
+    "Update-installatie hersteld; link naar de website bij het koppelen."
+   ],
+   "en": [
+    "Update installation fixed; link to the website when linking."
+   ]
+  },
+  {
+   "v": "1.0.517",
+   "nl": [
+    "RoffaTV-account: toestel koppelen met een code of QR-code."
+   ],
+   "en": [
+    "RoffaTV account: link a device with a code or QR code."
+   ]
+  },
+  {
+   "v": "1.0.516",
+   "nl": [
+    "Vastlopen in Films en series opgelost.",
+    "Crashrapport in de taal van de app."
+   ],
+   "en": [
+    "Freeze in Movies and series fixed.",
+    "Crash report in the app language."
+   ]
+  },
+  {
+   "v": "1.0.514",
+   "nl": [
+    "Zenders per competitie met vlag en groep."
+   ],
+   "en": [
+    "Channels per competition with flag and group."
+   ]
+  },
+  {
+   "v": "1.0.513",
+   "nl": [
+    "Matchday-rijen combineren; menuknop verhuisd naar Menustijl."
+   ],
+   "en": [
+    "Combine Matchday rows; menu button moved to Menu style."
+   ]
+  },
+  {
+   "v": "1.0.512",
+   "nl": [
+    "Zenders per competitie samengevoegd; betere landherkenning van zenders."
+   ],
+   "en": [
+    "Channels per competition merged; better country detection of channels."
+   ]
+  },
+  {
+   "v": "1.0.511",
+   "nl": [
+    "Doelpuntenmakers op de banner met alleen de achternaam."
+   ],
+   "en": [
+    "Goal scorers on the banner with surname only."
+   ]
+  },
+  {
+   "v": "1.0.510",
+   "nl": [
+    "Matchday toont niet langer een zender met een andere wedstrijd; gidsteksten netter."
+   ],
+   "en": [
+    "Matchday no longer shows a channel with another match; cleaner guide texts."
+   ]
+  },
+  {
+   "v": "1.0.509",
+   "nl": [
+    "Multiview: geluid en volume per vak."
+   ],
+   "en": [
+    "Multiview: sound and volume per tile."
+   ]
+  },
+  {
+   "v": "1.0.501",
+   "nl": [
+    "DRM-streams met ClearKey zonder ClearKey-blok; geen stil zwart scherm meer."
+   ],
+   "en": [
+    "DRM streams with ClearKey without a ClearKey block; no more silent black screen."
+   ]
+  },
+  {
+   "v": "1.0.497",
+   "nl": [
+    "Headers uit de playlist gelden voor de hele stream, ook na doorsturen."
+   ],
+   "en": [
+    "Headers from the playlist apply to the whole stream, also after redirects."
+   ]
+  },
+  {
+   "v": "1.0.496",
+   "nl": [
+    "Volgen: competities per werelddeel ingedeeld."
+   ],
+   "en": [
+    "Following: competitions grouped by continent."
+   ]
+  }
+ ],
+ "features": [
+  {
+   "nl": "Playlists en bronnen",
+   "en": "Playlists and sources",
+   "leadNl": "RoffaTV laadt meerdere playlists tegelijk.",
+   "leadEn": "RoffaTV loads several playlists at once.",
+   "items": [
+    {
+     "nl": "Drie soorten bronnen: M3U-link, Xtream-login en M3U-bestand.",
+     "en": "Three kinds of sources: M3U link, Xtream login and M3U file."
+    },
+    {
+     "nl": "Per playlist: naam, kleur, eigen User-Agent, en of zenders, films en series worden geladen.",
+     "en": "Per playlist: name, colour, own User-Agent, and whether channels, movies and series load."
+    },
+    {
+     "nl": "Logo's overnemen van een andere playlist.",
+     "en": "Take over logos from another playlist."
+    },
+    {
+     "nl": "Dubbele zenders samengevoegd; de app kiest de beste kwaliteit.",
+     "en": "Duplicate channels merged; the app picks the best quality."
+    },
+    {
+     "nl": "DASH en DRM: Widevine, PlayReady en ClearKey.",
+     "en": "DASH and DRM: Widevine, PlayReady and ClearKey."
+    },
+    {
+     "nl": "Headers per stream (User-Agent, Referer), ook na doorsturen.",
+     "en": "Headers per stream (User-Agent, Referer), also after redirects."
+    },
+    {
+     "nl": "Eigen cache: grote playlists laden snel.",
+     "en": "Own cache: large playlists load fast."
+    }
+   ]
+  },
+  {
+   "nl": "Tv-gids en zenders",
+   "en": "TV guide and channels",
+   "leadNl": "",
+   "leadEn": "",
+   "items": [
+    {
+     "nl": "EPG uit XMLTV; de gids van een Xtream-account komt er vanzelf bij.",
+     "en": "EPG from XMLTV; an Xtream account's guide is added automatically."
+    },
+    {
+     "nl": "Rastergids met tijdlijn, herinneringen en terugkijken.",
+     "en": "Grid guide with timeline, reminders and catch-up."
+    },
+    {
+     "nl": "Per zender: gids, logo, naam, verbergen en een tegelafbeelding.",
+     "en": "Per channel: guide, logo, name, hide and a tile image."
+    },
+    {
+     "nl": "Groepen tonen, verbergen en sorteren.",
+     "en": "Show, hide and sort groups."
+    },
+    {
+     "nl": "Favorieten met eigen volgorde, en Recent bekeken.",
+     "en": "Favourites with own order, and Recently watched."
+    }
+   ]
+  },
+  {
+   "nl": "Speler en multiview",
+   "en": "Player and multiview",
+   "leadNl": "",
+   "leadEn": "",
+   "items": [
+    {
+     "nl": "Infopaneel met programma, streaminfo en snelle knoppen.",
+     "en": "Info panel with programme, stream info and quick buttons."
+    },
+    {
+     "nl": "Beeldverhouding, audiospoor, ondertitels (ook OpenSubtitles) en resolutie kiezen.",
+     "en": "Aspect ratio, audio track, subtitles (also OpenSubtitles) and resolution."
+    },
+    {
+     "nl": "Automatisch herstel en duidelijke foutmeldingen met streamlog.",
+     "en": "Automatic recovery and clear error messages with stream log."
+    },
+    {
+     "nl": "Multiview: tot vier zenders, met geluid en volume per vak.",
+     "en": "Multiview: up to four channels, with sound and volume per tile."
+    },
+    {
+     "nl": "Zender naar een ander toestel sturen (cast-icoon).",
+     "en": "Send a channel to another device (cast icon)."
+    }
+   ]
+  },
+  {
+   "nl": "Opnemen",
+   "en": "Recording",
+   "leadNl": "In alle versies neem je op het toestel zelf op.",
+   "leadEn": "All versions record on the device itself.",
+   "items": [
+    {
+     "nl": "Live opnemen en opnames plannen vanuit de gids.",
+     "en": "Record live and schedule recordings from the guide."
+    },
+    {
+     "nl": "Opnames-rij op Home met scherpe thumbnails.",
+     "en": "Recordings row on Home with sharp thumbnails."
+    }
+   ]
+  },
+  {
+   "nl": "Films en series",
+   "en": "Movies and series",
+   "leadNl": "",
+   "leadEn": "",
+   "items": [
+    {
+     "nl": "VOD uit je playlist met posters, seizoenen en afleveringen.",
+     "en": "VOD from your playlist with posters, seasons and episodes."
+    },
+    {
+     "nl": "TMDB-rijen zoals Populair en Trending, met trailer.",
+     "en": "TMDB rows like Popular and Trending, with trailer."
+    },
+    {
+     "nl": "Verder kijken, ook met Stremio.",
+     "en": "Continue watching, also with Stremio."
+    }
+   ]
+  },
+  {
+   "nl": "Home",
+   "en": "Home",
+   "leadNl": "",
+   "leadEn": "",
+   "items": [
+    {
+     "nl": "Banner die meebeweegt met de gekozen tegel.",
+     "en": "Banner that follows the selected tile."
+    },
+    {
+     "nl": "Snelkoppelingen naar schermen en apps, en een app-lade.",
+     "en": "Shortcuts to screens and apps, and an app drawer."
+    },
+    {
+     "nl": "Rijen te verbergen, sorteren en combineren.",
+     "en": "Rows can be hidden, sorted and combined."
+    },
+    {
+     "nl": "Eigen stijl: 34 thema's, accentkleur en eigen thema.",
+     "en": "Own style: 34 themes, accent colour and custom theme."
+    }
+   ]
+  },
+  {
+   "nl": "Sport en Matchday",
+   "en": "Sports and Matchday",
+   "leadNl": "",
+   "leadEn": "",
+   "items": [
+    {
+     "nl": "Teams en competities volgen, ingedeeld per werelddeel.",
+     "en": "Follow teams and competitions, grouped by continent."
+    },
+    {
+     "nl": "NFL, NBA, NHL en MLB in alle versies.",
+     "en": "NFL, NBA, NHL and MLB in all versions."
+    },
+    {
+     "nl": "Matchday-tegel en -banner met aftelling en live-bolletje.",
+     "en": "Matchday tile and banner with countdown and live dot."
+    },
+    {
+     "nl": "Wedstrijdcentrum: opstellingen, doelpunten, stand en stadion.",
+     "en": "Match centre: line-ups, goals, table and stadium."
+    },
+    {
+     "nl": "Herinneringen en goal-meldingen met geluid.",
+     "en": "Reminders and goal alerts with sound."
+    }
+   ]
+  },
+  {
+   "nl": "Telefoon, sync en updates",
+   "en": "Phone, sync and updates",
+   "leadNl": "",
+   "leadEn": "",
+   "items": [
+    {
+     "nl": "Telefoonindeling met live tv, sport, films en series.",
+     "en": "Phone layout with live TV, sports, movies and series."
+    },
+    {
+     "nl": "Synchroniseren via je RoffaTV-account, of via wifi in huis.",
+     "en": "Sync through your RoffaTV account, or via Wi-Fi at home."
+    },
+    {
+     "nl": "Instellen via telefoon: playlists, EPG, tegels, snelkoppelingen, YouTube en back-up.",
+     "en": "Set up via phone: playlists, EPG, tiles, shortcuts, YouTube and backup."
+    },
+    {
+     "nl": "Updates via Google Drive; de app start zichzelf opnieuw.",
+     "en": "Updates via Google Drive; the app restarts itself."
+    },
+    {
+     "nl": "Zes talen: Nederlands, Engels, Portugees, Duits, Frans en Spaans.",
+     "en": "Six languages: Dutch, English, Portuguese, German, French and Spanish."
+    }
+   ]
+  },
+  {
+   "nl": "RoffaTV-account en website",
+   "en": "RoffaTV account and website",
+   "leadNl": "Voorlopig alleen in de persoonlijke versie.",
+   "leadEn": "For now only in the personal version.",
+   "items": [
+    {
+     "nl": "Toestel koppelen met een code of QR-code.",
+     "en": "Link a device with a code or QR code."
+    },
+    {
+     "nl": "Back-ups in je account, dagelijks automatisch.",
+     "en": "Backups in your account, automatic every day."
+    },
+    {
+     "nl": "Zenders, groepen, playlists en EPG beheren op de website.",
+     "en": "Manage channels, groups, playlists and EPG on the website."
+    },
+    {
+     "nl": "Thema en taal kiezen op de website; je toestellen nemen het over.",
+     "en": "Pick theme and language on the website; your devices take it over."
+    },
+    {
+     "nl": "Online-status en zender op afstand openen.",
+     "en": "Online status and open a channel remotely."
+    },
+    {
+     "nl": "Privacyverklaring en account zelf verwijderen.",
+     "en": "Privacy statement and delete your account yourself."
+    }
+   ]
+  }
+ ]
+}
