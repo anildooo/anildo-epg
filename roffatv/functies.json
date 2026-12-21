@@ -1,7 +1,21 @@
 {
- "version": "1.0.533",
+ "version": "1.0.534",
  "updated": "2026-12-21",
  "changes": [
+  {
+   "v": "1.0.534",
+   "date": "2026-12-21",
+   "nl": [
+    "Nieuwe tab YouTube op de website: je YouTube-kanalen toevoegen en verwijderen.",
+    "Kies of je YouTube-kanalen op al je toestellen hetzelfde zijn of per toestel verschillen (ook in de app).",
+    "Zenders op de website: samengevoegde zenders staan één keer, met een label en de versies uitklapbaar."
+   ],
+   "en": [
+    "New YouTube tab on the website: add and remove your YouTube channels.",
+    "Choose whether your YouTube channels are the same on all your devices or differ per device (also in the app).",
+    "Channels on the website: merged channels appear once, with a label and expandable versions."
+   ]
+  },
   {
    "v": "1.0.533",
    "date": "2026-12-21",
@@ -491,6 +505,10 @@
     {
      "nl": "Zenders, groepen, playlists en EPG beheren op de website.",
      "en": "Manage channels, groups, playlists and EPG on the website."
+    },
+    {
+     "nl": "YouTube-kanalen beheren op de website, overal hetzelfde of per toestel.",
+     "en": "Manage YouTube channels on the website, the same everywhere or per device."
     },
     {
      "nl": "Wijzigingen komen meteen door op toestellen die online zijn; synchroniseren kan ook vanaf de website.",
