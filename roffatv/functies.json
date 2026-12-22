@@ -3,6 +3,18 @@
  "updated": "2026-12-21",
  "changes": [
   {
+   "v": "1.0.549",
+   "date": "2026-12-22",
+   "nl": [
+    "Website: nieuw tabblad Sport om teams, competities, tours en klassen te volgen en ontvolgen (ook favoriet ♥).",
+    "Je toestellen nemen de wijzigingen over zodra ze online zijn; de website toont altijd wat de app volgt."
+   ],
+   "en": [
+    "Website: new Sports tab to follow and unfollow teams, competitions, tours and series (including favourite ♥).",
+    "Your devices apply the changes as soon as they are online; the website always shows what the app follows."
+   ]
+  },
+  {
    "v": "1.0.548",
    "date": "2026-12-22",
    "nl": [
@@ -707,6 +719,10 @@
     {
      "nl": "Privacyverklaring en account zelf verwijderen.",
      "en": "Privacy statement and delete your account yourself."
+    },
+    {
+     "nl": "Sport volgen: teams, competities en klassen.",
+     "en": "Follow sports: teams, competitions and series."
     }
    ]
   }
