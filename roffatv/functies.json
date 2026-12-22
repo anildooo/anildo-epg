@@ -3,6 +3,20 @@
  "updated": "2026-12-21",
  "changes": [
   {
+   "v": "1.0.545",
+   "date": "2026-12-22",
+   "nl": [
+    "Fight card: smaller venster met dichte achtergrond, hoofdgevecht met grote foto's tegenover elkaar, overige gevechten compact met kleine foto's.",
+    "Winnaar met gouden rand, verliezer grijs; geen nep-tijden meer per gevecht.",
+    "Golf-leaderboard met foto's van de spelers."
+   ],
+   "en": [
+    "Fight card: narrower window with solid background, main event with large photos facing each other, other bouts compact with small photos.",
+    "Winner with a gold ring, loser greyed out; no more fake times per bout.",
+    "Golf leaderboard with player photos."
+   ]
+  },
+  {
    "v": "1.0.544",
    "date": "2026-12-22",
    "nl": [
