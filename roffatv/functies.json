@@ -8,12 +8,16 @@
    "nl": [
     "Zenderlogo's automatisch uit de verzameling tv-logos (GitHub, bijna 10.000 logo's), gekoppeld op naam en land.",
     "Instelling bij Playlists: alleen als er geen logo is, altijd voorrang, of uit. Zelf gekozen logo's gaan altijd voor.",
-    "Bij Logo kiezen (app en website) staan voorstellen uit tv-logos bovenaan."
+    "Bij Logo kiezen (app en website) staan voorstellen uit tv-logos bovenaan.",
+    "Multiview: info in de vakken (naam, volume, luidspreker) verdwijnt na 4 seconden; instelbaar: automatisch, altijd of nooit.",
+    "Sport: NCAA Football en NCAA Basketball (mannen en vrouwen) volgen, met de AP Top 25 bovenaan."
    ],
    "en": [
     "Channel logos automatically from the tv-logos collection (GitHub, almost 10,000 logos), matched by name and country.",
     "Setting under Playlists: only when there's no logo, always first, or off. Logos you pick yourself always win.",
-    "Choose logo (app and website) shows suggestions from tv-logos at the top."
+    "Choose logo (app and website) shows suggestions from tv-logos at the top.",
+    "Multiview: tile info (name, volume, speaker) hides after 4 seconds; setting: auto, always or never.",
+    "Sports: follow NCAA Football and NCAA Basketball (men and women), with the AP Top 25 first."
    ]
   },
   {
@@ -399,6 +403,10 @@
      "en": "Multiview: up to four channels, with sound and volume per tile."
     },
     {
+     "nl": "Info in de multiview-vakken automatisch verbergen.",
+     "en": "Auto-hide the info on multiview tiles."
+    },
+    {
      "nl": "Zender naar een ander toestel sturen (cast-icoon).",
      "en": "Send a channel to another device (cast icon)."
     }
@@ -477,6 +485,10 @@
     {
      "nl": "NFL, NBA, NHL en MLB in alle versies.",
      "en": "NFL, NBA, NHL and MLB in all versions."
+    },
+    {
+     "nl": "NCAA Football en Basketball (mannen en vrouwen), met AP Top 25.",
+     "en": "NCAA Football and Basketball (men and women), with the AP Top 25."
     },
     {
      "nl": "Matchday-tegel en -banner met aftelling en live-bolletje.",
