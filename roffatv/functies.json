@@ -3,6 +3,20 @@
  "updated": "2026-12-21",
  "changes": [
   {
+   "v": "1.0.543",
+   "date": "2026-12-22",
+   "nl": [
+    "Golf: volg de PGA Tour, LPGA, DP World Tour en LIV Golf, met kalender, leider tijdens het toernooi en winnaar.",
+    "Tennis: landvlag bij spelers zonder foto en hun plaats op de wereldranglijst.",
+    "Motorsport: geen dubbel icoon meer in de lijst."
+   ],
+   "en": [
+    "Golf: follow the PGA Tour, LPGA, DP World Tour and LIV Golf, with calendar, leader during the tournament and winner.",
+    "Tennis: country flag for players without a photo, plus their world ranking position.",
+    "Motorsport: no more double icon in the list."
+   ]
+  },
+  {
    "v": "1.0.542",
    "date": "2026-12-22",
    "nl": [
@@ -537,6 +551,10 @@
     {
      "nl": "Tennis: ATP en WTA, spelers volgen, live setstand.",
      "en": "Tennis: ATP and WTA, follow players, live set score."
+    },
+    {
+     "nl": "Golf: PGA Tour, LPGA, DP World Tour en LIV.",
+     "en": "Golf: PGA Tour, LPGA, DP World Tour and LIV."
     },
     {
      "nl": "Matchday-tegel en -banner met aftelling en live-bolletje.",
