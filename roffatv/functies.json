@@ -3,6 +3,18 @@
  "updated": "2026-12-21",
  "changes": [
   {
+   "v": "1.0.551",
+   "date": "2026-12-23",
+   "nl": [
+    "RoffaTV is levenslang gratis: elk account krijgt een levenslange licentie voor 5 toestellen, ook als er later een betaalde versie komt.",
+    "Een account is nu verplicht: een nieuw toestel toont eerst een koppelscherm met code en QR-code; daarna start de app."
+   ],
+   "en": [
+    "RoffaTV is free for life: every account gets a lifetime licence for 5 devices, even if a paid version comes later.",
+    "An account is now required: a new device first shows a link screen with code and QR code; then the app starts."
+   ]
+  },
+  {
    "v": "1.0.550",
    "date": "2026-12-22",
    "nl": [
