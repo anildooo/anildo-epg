@@ -3,6 +3,16 @@
  "updated": "2026-12-21",
  "changes": [
   {
+   "v": "1.0.546",
+   "date": "2026-12-22",
+   "nl": [
+    "Vechtsporten: ook Bellator en KSW, met kalender, uitslagen en fight card."
+   ],
+   "en": [
+    "Combat sports: Bellator and KSW added, with calendar, results and fight card."
+   ]
+  },
+  {
    "v": "1.0.545",
    "date": "2026-12-22",
    "nl": [
@@ -585,8 +595,8 @@
      "en": "Golf: PGA Tour, LPGA, DP World Tour and LIV."
     },
     {
-     "nl": "Vechtsporten: UFC en PFL met fight card.",
-     "en": "Combat sports: UFC and PFL with fight card."
+     "nl": "Vechtsporten: UFC, PFL, Bellator en KSW met fight card.",
+     "en": "Combat sports: UFC, PFL, Bellator and KSW with fight card."
     },
     {
      "nl": "Matchday-tegel en -banner met aftelling en live-bolletje.",
