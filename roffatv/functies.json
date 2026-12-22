@@ -1,7 +1,21 @@
 {
- "version": "1.0.535",
+ "version": "1.0.536",
  "updated": "2026-12-21",
  "changes": [
+  {
+   "v": "1.0.536",
+   "date": "2026-12-22",
+   "nl": [
+    "Zenderlogo's automatisch uit de verzameling tv-logos (GitHub, bijna 10.000 logo's), gekoppeld op naam en land.",
+    "Instelling bij Playlists: alleen als er geen logo is, altijd voorrang, of uit. Zelf gekozen logo's gaan altijd voor.",
+    "Bij Logo kiezen (app en website) staan voorstellen uit tv-logos bovenaan."
+   ],
+   "en": [
+    "Channel logos automatically from the tv-logos collection (GitHub, almost 10,000 logos), matched by name and country.",
+    "Setting under Playlists: only when there's no logo, always first, or off. Logos you pick yourself always win.",
+    "Choose logo (app and website) shows suggestions from tv-logos at the top."
+   ]
+  },
   {
    "v": "1.0.535",
    "date": "2026-12-22",
@@ -347,6 +361,10 @@
     {
      "nl": "Per zender: gids, logo, naam, verbergen en een tegelafbeelding.",
      "en": "Per channel: guide, logo, name, hide and a tile image."
+    },
+    {
+     "nl": "Automatisch zenderlogo's uit de verzameling tv-logos, op naam en land.",
+     "en": "Automatic channel logos from the tv-logos collection, by name and country."
     },
     {
      "nl": "Groepen tonen, verbergen en sorteren.",
