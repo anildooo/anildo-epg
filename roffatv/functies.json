@@ -3,6 +3,18 @@
  "updated": "2026-12-21",
  "changes": [
   {
+   "v": "1.0.541",
+   "date": "2026-12-22",
+   "nl": [
+    "Motorsport alleen nog met volledige kalender via ESPN: Formule 1, IndyCar, NASCAR Cup, en nieuw NASCAR O'Reilly en NASCAR Truck.",
+    "MotoGP, Formule E, WEC, DTM en WRC zijn weggehaald (geen volledige kalender beschikbaar)."
+   ],
+   "en": [
+    "Motorsport now only with a full ESPN calendar: Formula 1, IndyCar, NASCAR Cup, plus new NASCAR O'Reilly and NASCAR Truck.",
+    "MotoGP, Formula E, WEC, DTM and WRC were removed (no full calendar available)."
+   ]
+  },
+  {
    "v": "1.0.540",
    "date": "2026-12-22",
    "nl": [
@@ -507,8 +519,8 @@
      "en": "NCAA Football and Basketball (men and women), with the AP Top 25."
     },
     {
-     "nl": "Motorsport: F1, MotoGP, IndyCar, NASCAR, Formule E, WEC, DTM en WRC.",
-     "en": "Motorsport: F1, MotoGP, IndyCar, NASCAR, Formula E, WEC, DTM and WRC."
+     "nl": "Motorsport: Formule 1, IndyCar en NASCAR (Cup, O'Reilly, Truck), met kalender en winnaars.",
+     "en": "Motorsport: Formula 1, IndyCar and NASCAR (Cup, O'Reilly, Truck), with calendar and winners."
     },
     {
      "nl": "Matchday-tegel en -banner met aftelling en live-bolletje.",
