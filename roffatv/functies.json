@@ -1,7 +1,21 @@
 {
- "version": "1.0.534",
+ "version": "1.0.535",
  "updated": "2026-12-21",
  "changes": [
+  {
+   "v": "1.0.535",
+   "date": "2026-12-22",
+   "nl": [
+    "Zender bewerken op de website: naam, logo-URL en gids (EPG) kiezen, met het live programma van nu en straks.",
+    "Onder elke zender op de website zie je wat er nu op is.",
+    "Nette vensters op de website in plaats van de pop-ups van de browser."
+   ],
+   "en": [
+    "Edit a channel on the website: name, logo URL and guide (EPG), with the live programme now and next.",
+    "Each channel on the website shows what's on now.",
+    "Proper dialogs on the website instead of the browser's pop-ups."
+   ]
+  },
   {
    "v": "1.0.534",
    "date": "2026-12-21",
@@ -505,6 +519,10 @@
     {
      "nl": "Zenders, groepen, playlists en EPG beheren op de website.",
      "en": "Manage channels, groups, playlists and EPG on the website."
+    },
+    {
+     "nl": "Per zender logo en gids kiezen op de website, met het live programma.",
+     "en": "Pick a logo and guide per channel on the website, with the live programme."
     },
     {
      "nl": "YouTube-kanalen beheren op de website, overal hetzelfde of per toestel.",
