@@ -3,6 +3,18 @@
  "updated": "2026-12-21",
  "changes": [
   {
+   "v": "1.0.542",
+   "date": "2026-12-22",
+   "nl": [
+    "Tennis: volg ATP- en WTA-spelers (wereldranglijst, top 150) of de hele tour.",
+    "Partijen als wedstrijdkaarten met setstand en live games per set: gevolgde spelers, top 10 en alles vanaf de kwartfinale."
+   ],
+   "en": [
+    "Tennis: follow ATP and WTA players (world ranking, top 150) or the whole tour.",
+    "Matches as match cards with set score and live games per set: followed players, top 10 and everything from the quarter-finals."
+   ]
+  },
+  {
    "v": "1.0.541",
    "date": "2026-12-22",
    "nl": [
@@ -521,6 +533,10 @@
     {
      "nl": "Motorsport: Formule 1, IndyCar en NASCAR (Cup, O'Reilly, Truck), met kalender en winnaars.",
      "en": "Motorsport: Formula 1, IndyCar and NASCAR (Cup, O'Reilly, Truck), with calendar and winners."
+    },
+    {
+     "nl": "Tennis: ATP en WTA, spelers volgen, live setstand.",
+     "en": "Tennis: ATP and WTA, follow players, live set score."
     },
     {
      "nl": "Matchday-tegel en -banner met aftelling en live-bolletje.",
