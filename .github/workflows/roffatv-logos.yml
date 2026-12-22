@@ -1,0 +1,25 @@
+# 1019: elke week de lijst met zenderlogo's (tv-logo/tv-logos) voor RoffaTV bijwerken
+name: RoffaTV logo-index
+on:
+  schedule:
+    - cron: "17 4 * * 1"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Logo-namen ophalen (zonder plaatjes)
+        run: git clone --depth 1 --filter=blob:none --no-checkout https://github.com/tv-logo/tv-logos /tmp/tv-logos
+      - name: Index maken
+        run: python3 tools/logos_index.py /tmp/tv-logos
+      - name: Opslaan als er iets veranderd is
+        run: |
+          git config user.name "roffatv-bot"
+          git config user.email "dev@roffatv.com"
+          git add roffatv/logos-index.json
+          if git diff --cached --quiet -- roffatv/logos-index.json; then echo "Geen wijzigingen"; exit 0; fi
+          git commit -m "RoffaTV: logo-index bijgewerkt"
+          git push
