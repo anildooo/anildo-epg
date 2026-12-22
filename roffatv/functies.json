@@ -3,6 +3,20 @@
  "updated": "2026-12-21",
  "changes": [
   {
+   "v": "1.0.544",
+   "date": "2026-12-22",
+   "nl": [
+    "Vechtsporten: volg UFC en PFL, met kalender en de winnaar van het hoofdgevecht.",
+    "Fight card: alle gevechten van een event met gewichtsklasse, records, winnaar, en hoe en in welke ronde het eindigde.",
+    "Golf: leaderboard met alle spelers, score per ronde en (live) de hole; op Home de top 3."
+   ],
+   "en": [
+    "Combat sports: follow UFC and PFL, with calendar and the main event winner.",
+    "Fight card: every bout of an event with weight class, records, winner, and how and in which round it ended.",
+    "Golf: leaderboard with all players, score per round and (live) the hole; top 3 on Home."
+   ]
+  },
+  {
    "v": "1.0.543",
    "date": "2026-12-22",
    "nl": [
@@ -555,6 +569,10 @@
     {
      "nl": "Golf: PGA Tour, LPGA, DP World Tour en LIV.",
      "en": "Golf: PGA Tour, LPGA, DP World Tour and LIV."
+    },
+    {
+     "nl": "Vechtsporten: UFC en PFL met fight card.",
+     "en": "Combat sports: UFC and PFL with fight card."
     },
     {
      "nl": "Matchday-tegel en -banner met aftelling en live-bolletje.",
