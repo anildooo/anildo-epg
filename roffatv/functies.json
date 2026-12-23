@@ -3,20 +3,6 @@
  "updated": "2026-12-21",
  "changes": [
   {
-   "v": "1.1.003",
-   "date": "2026-12-23",
-   "nl": [
-    "Het logo gebruikt nu de highlightkleuren van je thema (één highlightkleur = effen logo).",
-    "Nieuw oranje app-icoon, tv-launcherbanner en opstartscherm.",
-    "Het nieuwe logo ook op de stadionborden, in de Alle sporten-achtergrond en op de tv's in de Favorieten-, Live TV- en Matchday-banners."
-   ],
-   "en": [
-    "The logo now uses your theme's highlight colours (one highlight colour = solid logo).",
-    "New orange app icon, TV launcher banner and splash screen.",
-    "The new logo also on the stadium boards, in the All sports background and on the TVs in the Favourites, Live TV and Matchday banners."
-   ]
-  },
-  {
    "v": "1.1.002",
    "date": "2026-12-23",
    "nl": [
