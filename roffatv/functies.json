@@ -3,6 +3,18 @@
  "updated": "2026-12-21",
  "changes": [
   {
+   "v": "1.1.001",
+   "date": "2026-12-23",
+   "nl": [
+    "Na elke update toont de app eenmalig wat er nieuw is; ook terug te lezen via Instellingen › Algemeen › Over (OK).",
+    "Wijzigingen vanaf de website worden precies één keer uitgevoerd; geen herhaalde melding meer bij een YouTube-kanaal dat er al stond."
+   ],
+   "en": [
+    "After every update the app shows once what's new; you can also read it via Settings › General › About (OK).",
+    "Changes from the website are applied exactly once; no more repeated message for a YouTube channel that was already added."
+   ]
+  },
+  {
    "v": "1.1.000",
    "date": "2026-12-23",
    "nl": [
