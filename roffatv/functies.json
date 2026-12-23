@@ -3,6 +3,16 @@
  "updated": "2026-12-21",
  "changes": [
   {
+   "v": "1.1.005",
+   "date": "2026-12-23",
+   "nl": [
+    "Nieuwe banners voor Favorieten, Live TV en Matchday."
+   ],
+   "en": [
+    "New banners for Favourites, Live TV and Matchday."
+   ]
+  },
+  {
    "v": "1.1.004",
    "date": "2026-12-23",
    "nl": [
