@@ -3,6 +3,26 @@
  "updated": "2026-12-21",
  "changes": [
   {
+   "v": "1.1.017",
+   "date": "2026-12-24",
+   "nl": [
+    "Nieuwe YouTube-banner: de volledige thumbnail groot in beeld, de titel onder het logo.",
+    "Matchday-tegel opnieuw ingedeeld: bal en naam netjes in het midden.",
+    "Klokgrootte Klein is weer te kiezen.",
+    "Banners laden sneller.",
+    "Nieuwe instelling Lichte weergave: sneller op tv-boxen met weinig geheugen (standaard uit).",
+    "Staan er twee RoffaTV-versies op je toestel, dan wordt de andere op de achtergrond gesloten."
+   ],
+   "en": [
+    "New YouTube banner: the full thumbnail shown large, the title below the logo.",
+    "Matchday tile redesigned: ball and name neatly centred.",
+    "Clock size Small can be selected again.",
+    "Banners load faster.",
+    "New setting Lite display: faster on low-memory TV boxes (off by default).",
+    "If two RoffaTV versions are installed, the other one is closed in the background."
+   ]
+  },
+  {
    "v": "1.1.007",
    "date": "2026-12-24",
    "nl": [
