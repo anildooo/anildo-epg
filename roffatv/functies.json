@@ -3,6 +3,16 @@
  "updated": "2026-12-21",
  "changes": [
   {
+   "v": "1.1.018",
+   "date": "2026-12-24",
+   "nl": [
+    "Het nieuwe logo nu ook in het opstartscherm op Android 12 en nieuwer."
+   ],
+   "en": [
+    "The new logo now also on the splash screen on Android 12 and newer."
+   ]
+  },
+  {
    "v": "1.1.017",
    "date": "2026-12-24",
    "nl": [
