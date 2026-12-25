@@ -3,6 +3,20 @@
  "updated": "2026-12-21",
  "changes": [
   {
+   "v": "1.1.020",
+   "date": "2026-12-25",
+   "nl": [
+    "Na het aanzetten van de tv wacht RoffaTV op het netwerk voordat de laatste zender start.",
+    "Start de zender bij het openen niet, dan ga je terug naar het startscherm in plaats van een zwart scherm.",
+    "Veilig opstarten zet ook het startscherm terug op Home."
+   ],
+   "en": [
+    "After the TV is switched on, RoffaTV waits for the network before starting the last channel.",
+    "If the channel doesn't start when opening the app, you go back to the home screen instead of a black screen.",
+    "Safe mode also resets the start screen to Home."
+   ]
+  },
+  {
    "v": "1.1.019",
    "date": "2026-12-25",
    "nl": [
