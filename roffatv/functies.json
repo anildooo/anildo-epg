@@ -3,6 +3,18 @@
  "updated": "2026-12-21",
  "changes": [
   {
+   "v": "1.1.019",
+   "date": "2026-12-25",
+   "nl": [
+    "Crasht de app twee keer achter elkaar bij het opstarten, dan start hij veilig op: tijdelijke gegevens worden gewist, je account en instellingen blijven bewaard.",
+    "Crashmeldingen worden (alleen technisch, zonder persoonlijke gegevens) naar de RoffaTV-server gestuurd, zodat fouten sneller opgelost kunnen worden."
+   ],
+   "en": [
+    "If the app crashes twice in a row on startup, it starts in safe mode: temporary data is cleared, your account and settings are kept.",
+    "Crash reports (technical only, no personal data) are sent to the RoffaTV server so problems can be fixed faster."
+   ]
+  },
+  {
    "v": "1.1.018",
    "date": "2026-12-24",
    "nl": [
