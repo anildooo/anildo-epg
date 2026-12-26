@@ -3,6 +3,16 @@
   "updated": "2026-12-21",
   "changes": [
     {
+      "v": "1.1.029",
+      "date": "2026-12-26",
+      "nl": [
+        "Oplossing: de app kon vastlopen bij het opstarten op tragere toestellen met een grote zenderlijst."
+      ],
+      "en": [
+        "Fix: the app could freeze at startup on slower devices with a large channel list."
+      ]
+    },
+    {
       "v": "1.1.028",
       "date": "2026-12-26",
       "nl": [
