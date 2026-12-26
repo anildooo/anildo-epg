@@ -3,6 +3,22 @@
  "updated": "2026-12-21",
  "changes": [
   {
+   "v": "1.1.027",
+   "date": "2026-12-26",
+   "nl": [
+    "Wedstrijden worden vaker bevestigd op een zender, ook als de uitzending al eerder begon.",
+    "Nieuw bij een wedstrijd: Waarom niet bevestigd? stuurt de gids rond de aftrap naar RoffaTV, zodat het verbeterd kan worden.",
+    "Zenders met +1 krijgen de gids van de gewone zender, een uur later.",
+    "Zenders zonder gids: met één knop de lijst naar RoffaTV sturen."
+   ],
+   "en": [
+    "Matches are confirmed on a channel more often, also when the broadcast started earlier.",
+    "New for a match: Why not confirmed? sends the guide around kick-off to RoffaTV so it can be improved.",
+    "+1 channels get the guide of the regular channel, one hour later.",
+    "Channels without guide: send the list to RoffaTV with one button."
+   ]
+  },
+  {
    "v": "1.1.025",
    "date": "2026-12-26",
    "nl": [
