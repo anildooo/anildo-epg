@@ -3,6 +3,20 @@
  "updated": "2026-12-21",
  "changes": [
   {
+   "v": "1.1.025",
+   "date": "2026-12-26",
+   "nl": [
+    "Nieuw: aanvullende gids per land. Zenders zonder gids krijgen automatisch programma's uit een compacte landgids (o.a. Brazilië, Italië, Duitsland, Spanje, Portugal, VK, Turkije en Bulgarije). Uit te zetten in Instellingen › EPG.",
+    "Zenders met labels als (P) of (D) achter de naam worden beter aan de gids gekoppeld.",
+    "Het logo in het opstartscherm staat weer in de juiste verhouding."
+   ],
+   "en": [
+    "New: extra guide per country. Channels without a guide automatically get programmes from a compact country guide (incl. Brazil, Italy, Germany, Spain, Portugal, UK, Turkey and Bulgaria). Can be turned off in Settings › EPG.",
+    "Channels with labels like (P) or (D) after the name are matched to the guide better.",
+    "The logo on the splash screen has the correct proportions again."
+   ]
+  },
+  {
    "v": "1.1.021",
    "date": "2026-12-25",
    "nl": [
