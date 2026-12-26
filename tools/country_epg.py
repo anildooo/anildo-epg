@@ -24,31 +24,49 @@ COUNTRIES = {
         ],
         "days": 3,
         # Hoe de app Braziliaanse zenders in een playlist herkent
-        "match": {"prefixes": ["BR", "BRA", "BRASIL", "BRAZIL"], "groups": ["brasil", "brazil", "brasileir"], "tvgSuffix": ".br"},
+        "match": {"prefixes": ["BR", "BRA", "BRASIL", "BRAZIL"], "groups": ["brasil", "brazil", "brasileir", "brazilie", "brazilië"], "tvgSuffix": ".br"},
     },
     "it": {
         "name": "Italia",
         "sources": ["https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz"],
         "days": 3,
-        "match": {"prefixes": ["IT", "ITA", "ITALIA", "ITALY"], "groups": ["italia", "italy", "italian"], "tvgSuffix": ".it"},
+        "match": {"prefixes": ["IT", "ITA", "ITALIA", "ITALY"], "groups": ["italia", "italy", "italian", "italie", "italië"], "tvgSuffix": ".it"},
     },
     "de": {
         "name": "Deutschland",
         "sources": ["https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz"],
         "days": 2,  # groot land: 2 dagen houdt het bestand klein
-        "match": {"prefixes": ["DE", "GER", "DEU", "GERMANY", "DEUTSCHLAND"], "groups": ["deutsch", "germany", "german"], "tvgSuffix": ".de"},
+        "match": {"prefixes": ["DE", "GER", "DEU", "GERMANY", "DEUTSCHLAND"], "groups": ["deutsch", "germany", "german", "duitsland", "duitse"], "tvgSuffix": ".de"},
     },
     "bg": {
         "name": "България",
         "sources": ["https://epgshare01.online/epgshare01/epg_ripper_BG1.xml.gz"],
         "days": 3,
-        "match": {"prefixes": ["BG", "BUL", "BULGARIA"], "groups": ["bulgaria", "bulgar", "българ"], "tvgSuffix": ".bg"},
+        "match": {"prefixes": ["BG", "BUL", "BULGARIA"], "groups": ["bulgaria", "bulgar", "българ", "bulgarije"], "tvgSuffix": ".bg"},
     },
     "es": {
         "name": "España",
         "sources": ["https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz"],
         "days": 2,
-        "match": {"prefixes": ["ES", "ESP", "SPAIN", "ESPANA", "ESPAÑA"], "groups": ["spain", "espana", "españa", "spanish"], "tvgSuffix": ".es"},
+        "match": {"prefixes": ["ES", "ESP", "SPAIN", "ESPANA", "ESPAÑA"], "groups": ["spain", "espana", "españa", "spanish", "spanje", "spaanse"], "tvgSuffix": ".es"},
+    },
+    "pt": {
+        "name": "Portugal",
+        "sources": ["https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz"],
+        "days": 3,
+        "match": {"prefixes": ["PT", "POR", "PORTUGAL"], "groups": ["portugal", "portugues"], "tvgSuffix": ".pt"},
+    },
+    "uk": {
+        "name": "United Kingdom",
+        "sources": ["https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz"],
+        "days": 2,
+        "match": {"prefixes": ["UK", "GB", "ENGLAND"], "groups": ["uk sky", "uk ", "united kingdom", "engeland", "britain", "british"], "tvgSuffix": ".uk"},
+    },
+    "tr": {
+        "name": "Türkiye",
+        "sources": ["https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz", "https://epgshare01.online/epgshare01/epg_ripper_TR3.xml.gz"],
+        "days": 3,
+        "match": {"prefixes": ["TR", "TUR", "TURKEY", "TURKIYE"], "groups": ["turk", "türk", "turkije"], "tvgSuffix": ".tr"},
     },
 }
 
