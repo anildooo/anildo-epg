@@ -26,6 +26,18 @@ COUNTRIES = {
         # Hoe de app Braziliaanse zenders in een playlist herkent
         "match": {"prefixes": ["BR", "BRA", "BRASIL", "BRAZIL"], "groups": ["brasil", "brazil", "brasileir"], "tvgSuffix": ".br"},
     },
+    "it": {
+        "name": "Italia",
+        "sources": ["https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz"],
+        "days": 3,
+        "match": {"prefixes": ["IT", "ITA", "ITALIA", "ITALY"], "groups": ["italia", "italy", "italian"], "tvgSuffix": ".it"},
+    },
+    "de": {
+        "name": "Deutschland",
+        "sources": ["https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz"],
+        "days": 2,  # groot land: 2 dagen houdt het bestand klein
+        "match": {"prefixes": ["DE", "GER", "DEU", "GERMANY", "DEUTSCHLAND"], "groups": ["deutsch", "germany", "german"], "tvgSuffix": ".de"},
+    },
 }
 
 DESC_MAX = 220

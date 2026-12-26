@@ -5,9 +5,9 @@
    "name": "Brasil",
    "url": "https://raw.githubusercontent.com/anildooo/anildo-epg/main/epg/countries/br.xml.gz",
    "channels": 177,
-   "programmes": 17130,
-   "bytes": 464845,
-   "updated": 1798281538,
+   "programmes": 17059,
+   "bytes": 464432,
+   "updated": 1798282638,
    "match": {
     "prefixes": [
      "BR",
@@ -22,7 +22,52 @@
     ],
     "tvgSuffix": ".br"
    }
+  },
+  "it": {
+   "name": "Italia",
+   "url": "https://raw.githubusercontent.com/anildooo/anildo-epg/main/epg/countries/it.xml.gz",
+   "channels": 142,
+   "programmes": 14721,
+   "bytes": 709045,
+   "updated": 1798282639,
+   "match": {
+    "prefixes": [
+     "IT",
+     "ITA",
+     "ITALIA",
+     "ITALY"
+    ],
+    "groups": [
+     "italia",
+     "italy",
+     "italian"
+    ],
+    "tvgSuffix": ".it"
+   }
+  },
+  "de": {
+   "name": "Deutschland",
+   "url": "https://raw.githubusercontent.com/anildooo/anildo-epg/main/epg/countries/de.xml.gz",
+   "channels": 245,
+   "programmes": 14193,
+   "bytes": 948534,
+   "updated": 1798282641,
+   "match": {
+    "prefixes": [
+     "DE",
+     "GER",
+     "DEU",
+     "GERMANY",
+     "DEUTSCHLAND"
+    ],
+    "groups": [
+     "deutsch",
+     "germany",
+     "german"
+    ],
+    "tvgSuffix": ".de"
+   }
   }
  },
- "updated": 1798281538
+ "updated": 1798282641
 }
