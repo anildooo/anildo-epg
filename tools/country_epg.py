@@ -40,7 +40,8 @@ COUNTRIES = {
     },
     "bg": {
         "name": "България",
-        "sources": ["https://epgshare01.online/epgshare01/epg_ripper_BG1.xml.gz"],
+        # tv.dir.bg (via iptv-org/epg in de workflow) heeft BNT 1-4, NOVA, Diema, Bulgaria ON AIR …
+        "sources": ["file:grab/bg-dir.xml", "https://epgshare01.online/epgshare01/epg_ripper_BG1.xml.gz"],
         "days": 3,
         "match": {"prefixes": ["BG", "BUL", "BULGARIA"], "groups": ["bulgaria", "bulgar", "българ", "bulgarije"], "tvgSuffix": ".bg"},
     },
@@ -74,6 +75,10 @@ DESC_MAX = 220
 
 
 def fetch(url):
+    # 1092: lokaal bestand (bijv. gegrabd met iptv-org/epg in de workflow)
+    if url.startswith("file:"):
+        data = open(url[5:], "rb").read()
+        return gzip.decompress(data) if data[:2] == b"\x1f\x8b" else data
     req = urllib.request.Request(url, headers={"User-Agent": "RoffaTV-EPG/1.0"})
     data = urllib.request.urlopen(req, timeout=120).read()
     if data[:2] == b"\x1f\x8b":
@@ -81,9 +86,16 @@ def fetch(url):
     return data
 
 
+_CYR = dict(zip("абвгдежзийклмнопрстуфхцчшщъьюяАБВГДЕЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЬЮЯ",
+                ["a","b","v","g","d","e","zh","z","i","y","k","l","m","n","o","p","r","s","t","u","f","h","ts","ch","sh","sht","a","","yu","ya",
+                 "A","B","V","G","D","E","Zh","Z","I","Y","K","L","M","N","O","P","R","S","T","U","F","H","Ts","Ch","Sh","Sht","A","","Yu","Ya"]))
+
+
 def clean_name(cid, display):
     """Leesbare zendernaam: stad/staat-voorvoegsel en landachtervoegsel weg, punten -> spaties."""
     s = display or cid
+    s = re.sub(r"\s*\([^)]{3,}\)", "", s)               # "(f.k.a Boomerang TV)", "(БНТ1)" weg
+    s = "".join(_CYR.get(c, c) for c in s)                 # "БНТ1" -> "BNT1"
     s = re.sub(r"^[^/]{2,40}/[A-Z]{2}(\.\.|\s+)", "", s)   # "São.Paulo/SP.." of "Belo Horizonte/MG "
     s = re.sub(r"\.(br|[a-z]{2})$", "", s)            # ".br"
     s = s.replace(".", " ").replace("³", "").strip()

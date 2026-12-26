@@ -4,10 +4,10 @@
   "br": {
    "name": "Brasil",
    "url": "https://raw.githubusercontent.com/anildooo/anildo-epg/main/epg/countries/br.xml.gz",
-   "channels": 177,
-   "programmes": 17216,
-   "bytes": 463414,
-   "updated": 1798286982,
+   "channels": 176,
+   "programmes": 17040,
+   "bytes": 460194,
+   "updated": 1798288825,
    "match": {
     "prefixes": [
      "BR",
@@ -140,8 +140,7 @@
     "tooncast",
     "travelboxbrasil",
     "travelboxbrazil",
-    "tvaparecidaaberta",
-    "tvaparecidaespelho",
+    "tvaparecida",
     "tvbrasil",
     "tvbrasil2",
     "tvcamara",
@@ -168,9 +167,9 @@
    "name": "Italia",
    "url": "https://raw.githubusercontent.com/anildooo/anildo-epg/main/epg/countries/it.xml.gz",
    "channels": 129,
-   "programmes": 14433,
-   "bytes": 677394,
-   "updated": 1798286983,
+   "programmes": 14331,
+   "bytes": 672647,
+   "updated": 1798288826,
    "match": {
     "prefixes": [
      "IT",
@@ -281,10 +280,10 @@
   "de": {
    "name": "Deutschland",
    "url": "https://raw.githubusercontent.com/anildooo/anildo-epg/main/epg/countries/de.xml.gz",
-   "channels": 245,
-   "programmes": 14223,
-   "bytes": 949303,
-   "updated": 1798286985,
+   "channels": 244,
+   "programmes": 14122,
+   "bytes": 948492,
+   "updated": 1798288828,
    "match": {
     "prefixes": [
      "DE",
@@ -309,7 +308,6 @@
     "adultchannel",
     "anixe",
     "ardalpha",
-    "arte",
     "atvii",
     "automotorsport",
     "bbcone",
@@ -335,13 +333,10 @@
     "esports1",
     "esportsone",
     "eurod",
-    "euronewsger",
     "eurostar",
     "extremesports",
     "fixfoxi",
     "france2",
-    "france24engl",
-    "france24franz",
     "france3",
     "france4",
     "france5",
@@ -491,10 +486,10 @@
   "bg": {
    "name": "България",
    "url": "https://raw.githubusercontent.com/anildooo/anildo-epg/main/epg/countries/bg.xml.gz",
-   "channels": 52,
-   "programmes": 1900,
-   "bytes": 78105,
-   "updated": 1798286985,
+   "channels": 60,
+   "programmes": 2095,
+   "bytes": 87982,
+   "updated": 1798288829,
    "match": {
     "prefixes": [
      "BG",
@@ -510,18 +505,26 @@
     "tvgSuffix": ".bg"
    },
    "names": [
+    "balgariyaonear",
     "bloombergtvbulgaria",
+    "bnt",
+    "bnt1",
+    "bnt2",
+    "bntsvyat",
     "btv",
     "btvaction",
     "btvcinema",
     "btvcomedy",
     "btvstory",
     "crimeandinvestigation",
+    "diema",
+    "diemafemili",
     "diemasport",
     "diemasport2",
     "diemasport3",
     "epicdrama",
     "eurosport",
+    "evrokomnktv",
     "filmboxextra",
     "filmboxstars",
     "hbo3",
@@ -533,6 +536,8 @@
     "maxsport4",
     "nationalgeographicchannel",
     "novanews",
+    "novasport",
+    "novateleviziya",
     "pickboxtv",
     "ringbg",
     "thevoice",
@@ -547,9 +552,9 @@
    "name": "España",
    "url": "https://raw.githubusercontent.com/anildooo/anildo-epg/main/epg/countries/es.xml.gz",
    "channels": 239,
-   "programmes": 14545,
-   "bytes": 750595,
-   "updated": 1798286986,
+   "programmes": 14535,
+   "bytes": 749774,
+   "updated": 1798288830,
    "match": {
     "prefixes": [
      "ES",
@@ -772,10 +777,10 @@
   "pt": {
    "name": "Portugal",
    "url": "https://raw.githubusercontent.com/anildooo/anildo-epg/main/epg/countries/pt.xml.gz",
-   "channels": 164,
-   "programmes": 13715,
-   "bytes": 739273,
-   "updated": 1798286988,
+   "channels": 163,
+   "programmes": 13598,
+   "bytes": 734362,
+   "updated": 1798288831,
    "match": {
     "prefixes": [
      "PT",
@@ -792,8 +797,6 @@
     "abolatv",
     "afromusicchannel",
     "amccrime",
-    "artedeutsch",
-    "artefrancais",
     "artv",
     "azorestv",
     "bntworld",
@@ -892,9 +895,9 @@
    "name": "United Kingdom",
    "url": "https://raw.githubusercontent.com/anildooo/anildo-epg/main/epg/countries/uk.xml.gz",
    "channels": 372,
-   "programmes": 21701,
-   "bytes": 884924,
-   "updated": 1798286990,
+   "programmes": 21723,
+   "bytes": 885812,
+   "updated": 1798288833,
    "match": {
     "prefixes": [
      "UK",
@@ -1038,7 +1041,7 @@
     "greataction",
     "greataction1",
     "greatesthits",
-    "greatesthitsradiowestsussex",
+    "greatesthitsradio",
     "greatmovies",
     "greatmovies1",
     "greatromance",
@@ -1183,7 +1186,7 @@
     "stvnorth1",
     "takbeertv",
     "talkingpictures",
-    "talkradiotalktv",
+    "talkradio",
     "talksport",
     "tbnuk",
     "tjc",
@@ -1247,9 +1250,9 @@
    "name": "Türkiye",
    "url": "https://raw.githubusercontent.com/anildooo/anildo-epg/main/epg/countries/tr.xml.gz",
    "channels": 257,
-   "programmes": 30428,
-   "bytes": 818807,
-   "updated": 1798286992,
+   "programmes": 30199,
+   "bytes": 814074,
+   "updated": 1798288835,
    "match": {
     "prefixes": [
      "TR",
@@ -1472,5 +1475,5 @@
    ]
   }
  },
- "updated": 1798286992
+ "updated": 1798288835
 }

@@ -12,13 +12,26 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
 
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      # 1092: extra bronnen via iptv-org/epg (bijv. Bulgarije: tv.dir.bg met BNT, NOVA, Diema)
+      - name: Extra bronnen ophalen (iptv-org/epg)
+        continue-on-error: true
+        run: |
+          git clone --depth 1 https://github.com/iptv-org/epg.git grabber
+          cd grabber && npm install --no-audit --no-fund
+          mkdir -p ../grab
+          npm run grab --- --channels=sites/tv.dir.bg/tv.dir.bg.channels.xml --output=../grab/bg-dir.xml --days=2 --timeout=30000 --maxConnections=4
 
       - name: Gidsen per land maken
         run: python3 tools/country_epg.py
