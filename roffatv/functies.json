@@ -1,934 +1,946 @@
 {
- "version": "1.0.536",
- "updated": "2026-12-21",
- "changes": [
-  {
-   "v": "1.1.027",
-   "date": "2026-12-26",
-   "nl": [
-    "Wedstrijden worden vaker bevestigd op een zender, ook als de uitzending al eerder begon.",
-    "Nieuw bij een wedstrijd: Waarom niet bevestigd? stuurt de gids rond de aftrap naar RoffaTV, zodat het verbeterd kan worden.",
-    "Zenders met +1 krijgen de gids van de gewone zender, een uur later.",
-    "Zenders zonder gids: met één knop de lijst naar RoffaTV sturen."
-   ],
-   "en": [
-    "Matches are confirmed on a channel more often, also when the broadcast started earlier.",
-    "New for a match: Why not confirmed? sends the guide around kick-off to RoffaTV so it can be improved.",
-    "+1 channels get the guide of the regular channel, one hour later.",
-    "Channels without guide: send the list to RoffaTV with one button."
-   ]
-  },
-  {
-   "v": "1.1.025",
-   "date": "2026-12-26",
-   "nl": [
-    "Nieuw: aanvullende gids per land. Zenders zonder gids krijgen automatisch programma's uit een compacte landgids (o.a. Brazilië, Italië, Duitsland, Spanje, Portugal, VK, Turkije en Bulgarije). Uit te zetten in Instellingen › EPG.",
-    "Zenders met labels als (P) of (D) achter de naam worden beter aan de gids gekoppeld.",
-    "Het logo in het opstartscherm staat weer in de juiste verhouding."
-   ],
-   "en": [
-    "New: extra guide per country. Channels without a guide automatically get programmes from a compact country guide (incl. Brazil, Italy, Germany, Spain, Portugal, UK, Turkey and Bulgaria). Can be turned off in Settings › EPG.",
-    "Channels with labels like (P) or (D) after the name are matched to the guide better.",
-    "The logo on the splash screen has the correct proportions again."
-   ]
-  },
-  {
-   "v": "1.1.021",
-   "date": "2026-12-25",
-   "nl": [
-    "Opgelost: sinds 1.1.017 kon de app na een herstart of update niet meer openen. Je hoeft je appgegevens niet meer te wissen."
-   ],
-   "en": [
-    "Fixed: since 1.1.017 the app could fail to open after a restart or update. You no longer need to clear the app data."
-   ]
-  },
-  {
-   "v": "1.1.020",
-   "date": "2026-12-25",
-   "nl": [
-    "Na het aanzetten van de tv wacht RoffaTV op het netwerk voordat de laatste zender start.",
-    "Start de zender bij het openen niet, dan ga je terug naar het startscherm in plaats van een zwart scherm.",
-    "Veilig opstarten zet ook het startscherm terug op Home."
-   ],
-   "en": [
-    "After the TV is switched on, RoffaTV waits for the network before starting the last channel.",
-    "If the channel doesn't start when opening the app, you go back to the home screen instead of a black screen.",
-    "Safe mode also resets the start screen to Home."
-   ]
-  },
-  {
-   "v": "1.1.019",
-   "date": "2026-12-25",
-   "nl": [
-    "Crasht de app twee keer achter elkaar bij het opstarten, dan start hij veilig op: tijdelijke gegevens worden gewist, je account en instellingen blijven bewaard.",
-    "Crashmeldingen worden (alleen technisch, zonder persoonlijke gegevens) naar de RoffaTV-server gestuurd, zodat fouten sneller opgelost kunnen worden."
-   ],
-   "en": [
-    "If the app crashes twice in a row on startup, it starts in safe mode: temporary data is cleared, your account and settings are kept.",
-    "Crash reports (technical only, no personal data) are sent to the RoffaTV server so problems can be fixed faster."
-   ]
-  },
-  {
-   "v": "1.1.018",
-   "date": "2026-12-24",
-   "nl": [
-    "Het nieuwe logo nu ook in het opstartscherm op Android 12 en nieuwer."
-   ],
-   "en": [
-    "The new logo now also on the splash screen on Android 12 and newer."
-   ]
-  },
-  {
-   "v": "1.1.017",
-   "date": "2026-12-24",
-   "nl": [
-    "Nieuwe YouTube-banner: de volledige thumbnail groot in beeld, de titel onder het logo.",
-    "Matchday-tegel opnieuw ingedeeld: bal en naam netjes in het midden.",
-    "Klokgrootte Klein is weer te kiezen.",
-    "Banners laden sneller.",
-    "Nieuwe instelling Lichte weergave: sneller op tv-boxen met weinig geheugen (standaard uit).",
-    "Staan er twee RoffaTV-versies op je toestel, dan wordt de andere op de achtergrond gesloten."
-   ],
-   "en": [
-    "New YouTube banner: the full thumbnail shown large, the title below the logo.",
-    "Matchday tile redesigned: ball and name neatly centred.",
-    "Clock size Small can be selected again.",
-    "Banners load faster.",
-    "New setting Lite display: faster on low-memory TV boxes (off by default).",
-    "If two RoffaTV versions are installed, the other one is closed in the background."
-   ]
-  },
-  {
-   "v": "1.1.007",
-   "date": "2026-12-24",
-   "nl": [
-    "Technische update, geen nieuwe functies."
-   ],
-   "en": [
-    "Technical update, no new features."
-   ]
-  },
-  {
-   "v": "1.1.006",
-   "date": "2026-12-23",
-   "nl": [
-    "Banners voor Favorieten, Live TV en Matchday bijgewerkt."
-   ],
-   "en": [
-    "Updated banners for Favourites, Live TV and Matchday."
-   ]
-  },
-  {
-   "v": "1.1.005",
-   "date": "2026-12-23",
-   "nl": [
-    "Nieuwe banners voor Favorieten, Live TV en Matchday."
-   ],
-   "en": [
-    "New banners for Favourites, Live TV and Matchday."
-   ]
-  },
-  {
-   "v": "1.1.004",
-   "date": "2026-12-23",
-   "nl": [
-    "Nieuw app-icoon, tv-launcherbanner en opstartscherm.",
-    "Het nieuwe logo ook op de stadionborden, in de Alle sporten-achtergrond en op de tv's in de Favorieten-, Live TV- en Matchday-banners.",
-    "Nieuw thema: RoffaTV Green (navy en donkergroen, met goud en limoen)."
-   ],
-   "en": [
-    "New app icon, TV launcher banner and splash screen.",
-    "The new logo also on the stadium boards, in the All sports background and on the TVs in the Favourites, Live TV and Matchday banners.",
-    "New theme: RoffaTV Green (navy and dark green, with gold and lime)."
-   ]
-  },
-  {
-   "v": "1.1.002",
-   "date": "2026-12-23",
-   "nl": [
-    "Nieuw RoffaTV-logo, in de app, op de website en op de telefoonpagina."
-   ],
-   "en": [
-    "New RoffaTV logo, in the app, on the website and on the phone page."
-   ]
-  },
-  {
-   "v": "1.1.001",
-   "date": "2026-12-23",
-   "nl": [
-    "Na elke update toont de app eenmalig wat er nieuw is; ook terug te lezen via Instellingen › Algemeen › Over (OK).",
-    "Wijzigingen vanaf de website worden precies één keer uitgevoerd; geen herhaalde melding meer bij een YouTube-kanaal dat er al stond."
-   ],
-   "en": [
-    "After every update the app shows once what's new; you can also read it via Settings › General › About (OK).",
-    "Changes from the website are applied exactly once; no more repeated message for a YouTube channel that was already added."
-   ]
-  },
-  {
-   "v": "1.1.000",
-   "date": "2026-12-23",
-   "nl": [
-    "Nieuwe versiereeks 1.1. De publieke versie is bijgewerkt met alles van de afgelopen weken: verplicht (gratis) account, levenslang gratis op 5 toestellen, alle nieuwe sporten (tennis, golf, motorsport, vechtsporten, rugby, AFL, NCAA, WNBA) en volgen via de website."
-   ],
-   "en": [
-    "New version series 1.1. The public version now includes everything from the past weeks: required (free) account, free for life on 5 devices, all new sports (tennis, golf, motorsport, combat sports, rugby, AFL, NCAA, WNBA) and following from the website."
-   ]
-  },
-  {
-   "v": "1.0.552",
-   "date": "2026-12-23",
-   "nl": [
-    "Na ontkoppelen (in de app of op de website) verschijnt het koppelscherm meteen, niet pas na herstarten."
-   ],
-   "en": [
-    "After unlinking (in the app or on the website) the link screen appears right away, not only after a restart."
-   ]
-  },
-  {
-   "v": "1.0.551",
-   "date": "2026-12-23",
-   "nl": [
-    "RoffaTV is levenslang gratis: elk account krijgt een levenslange licentie voor 5 toestellen, ook als er later een betaalde versie komt.",
-    "Een account is nu verplicht: een nieuw toestel toont eerst een koppelscherm met code en QR-code; daarna start de app."
-   ],
-   "en": [
-    "RoffaTV is free for life: every account gets a lifetime licence for 5 devices, even if a paid version comes later.",
-    "An account is now required: a new device first shows a link screen with code and QR code; then the app starts."
-   ]
-  },
-  {
-   "v": "1.0.550",
-   "date": "2026-12-22",
-   "nl": [
-    "Website: ook nationale elftallen volgen (198 landen); alles wat je in de app volgt kan nu ook via de website."
-   ],
-   "en": [
-    "Website: follow national teams too (198 countries); everything you can follow in the app can now be followed on the website."
-   ]
-  },
-  {
-   "v": "1.0.549",
-   "date": "2026-12-22",
-   "nl": [
-    "Website: nieuw tabblad Sport om teams, competities, tours en klassen te volgen en ontvolgen (ook favoriet ♥).",
-    "Je toestellen nemen de wijzigingen over zodra ze online zijn; de website toont altijd wat de app volgt."
-   ],
-   "en": [
-    "Website: new Sports tab to follow and unfollow teams, competitions, tours and series (including favourite ♥).",
-    "Your devices apply the changes as soon as they are online; the website always shows what the app follows."
-   ]
-  },
-  {
-   "v": "1.0.548",
-   "date": "2026-12-22",
-   "nl": [
-    "Eigen banners voor DP World Tour en LIV Golf: nu heeft elke competitie een eigen banner."
-   ],
-   "en": [
-    "Own banners for DP World Tour and LIV Golf: every competition now has its own banner."
-   ]
-  },
-  {
-   "v": "1.0.547",
-   "date": "2026-12-22",
-   "nl": [
-    "Nieuwe sporten: rugby (Six Nations, WK rugby, Premiership), Australian football (AFL), WNBA, NCAA ijshockey en NCAA honkbal.",
-    "Eigen banners voor bijna alle competities: NASCAR, IndyCar, PGA, LPGA, PFL, Bellator, KSW, rugby, AFL, WNBA en NCAA."
-   ],
-   "en": [
-    "New sports: rugby (Six Nations, Rugby World Cup, Premiership), Australian football (AFL), WNBA, NCAA ice hockey and NCAA baseball.",
-    "Own banners for almost every competition: NASCAR, IndyCar, PGA, LPGA, PFL, Bellator, KSW, rugby, AFL, WNBA and NCAA."
-   ]
-  },
-  {
-   "v": "1.0.546",
-   "date": "2026-12-22",
-   "nl": [
-    "Vechtsporten: ook Bellator en KSW, met kalender, uitslagen en fight card."
-   ],
-   "en": [
-    "Combat sports: Bellator and KSW added, with calendar, results and fight card."
-   ]
-  },
-  {
-   "v": "1.0.545",
-   "date": "2026-12-22",
-   "nl": [
-    "Fight card: smaller venster met dichte achtergrond, hoofdgevecht met grote foto's tegenover elkaar, overige gevechten compact met kleine foto's.",
-    "Winnaar met gouden rand, verliezer grijs; geen nep-tijden meer per gevecht.",
-    "Golf-leaderboard met foto's van de spelers."
-   ],
-   "en": [
-    "Fight card: narrower window with solid background, main event with large photos facing each other, other bouts compact with small photos.",
-    "Winner with a gold ring, loser greyed out; no more fake times per bout.",
-    "Golf leaderboard with player photos."
-   ]
-  },
-  {
-   "v": "1.0.544",
-   "date": "2026-12-22",
-   "nl": [
-    "Vechtsporten: volg UFC en PFL, met kalender en de winnaar van het hoofdgevecht.",
-    "Fight card: alle gevechten van een event met gewichtsklasse, records, winnaar, en hoe en in welke ronde het eindigde.",
-    "Golf: leaderboard met alle spelers, score per ronde en (live) de hole; op Home de top 3."
-   ],
-   "en": [
-    "Combat sports: follow UFC and PFL, with calendar and the main event winner.",
-    "Fight card: every bout of an event with weight class, records, winner, and how and in which round it ended.",
-    "Golf: leaderboard with all players, score per round and (live) the hole; top 3 on Home."
-   ]
-  },
-  {
-   "v": "1.0.543",
-   "date": "2026-12-22",
-   "nl": [
-    "Golf: volg de PGA Tour, LPGA, DP World Tour en LIV Golf, met kalender, leider tijdens het toernooi en winnaar.",
-    "Tennis: landvlag bij spelers zonder foto en hun plaats op de wereldranglijst.",
-    "Motorsport: geen dubbel icoon meer in de lijst."
-   ],
-   "en": [
-    "Golf: follow the PGA Tour, LPGA, DP World Tour and LIV Golf, with calendar, leader during the tournament and winner.",
-    "Tennis: country flag for players without a photo, plus their world ranking position.",
-    "Motorsport: no more double icon in the list."
-   ]
-  },
-  {
-   "v": "1.0.542",
-   "date": "2026-12-22",
-   "nl": [
-    "Tennis: volg ATP- en WTA-spelers (wereldranglijst, top 150) of de hele tour.",
-    "Partijen als wedstrijdkaarten met setstand en live games per set: gevolgde spelers, top 10 en alles vanaf de kwartfinale."
-   ],
-   "en": [
-    "Tennis: follow ATP and WTA players (world ranking, top 150) or the whole tour.",
-    "Matches as match cards with set score and live games per set: followed players, top 10 and everything from the quarter-finals."
-   ]
-  },
-  {
-   "v": "1.0.541",
-   "date": "2026-12-22",
-   "nl": [
-    "Motorsport alleen nog met volledige kalender via ESPN: Formule 1, IndyCar, NASCAR Cup, en nieuw NASCAR O'Reilly en NASCAR Truck.",
-    "MotoGP, Formule E, WEC, DTM en WRC zijn weggehaald (geen volledige kalender beschikbaar)."
-   ],
-   "en": [
-    "Motorsport now only with a full ESPN calendar: Formula 1, IndyCar, NASCAR Cup, plus new NASCAR O'Reilly and NASCAR Truck.",
-    "MotoGP, Formula E, WEC, DTM and WRC were removed (no full calendar available)."
-   ]
-  },
-  {
-   "v": "1.0.540",
-   "date": "2026-12-22",
-   "nl": [
-    "Motorsport: volg Formule 1, MotoGP, IndyCar, NASCAR, Formule E, WEC, DTM en WRC, met kalender en uitslagen.",
-    "Races van je gevolgde klassen staan op Home in de sportrij; klikken kijkt op een passende zender.",
-    "Nieuwe sportbanners, ook voor NCAA Football en Basketball (mannen en vrouwen).",
-    "F1, IndyCar en NASCAR: volledige kalender via ESPN (ook 2027); trainingen en testdagen staan niet meer in de kalender."
-   ],
-   "en": [
-    "Motorsport: follow Formula 1, MotoGP, IndyCar, NASCAR, Formula E, WEC, DTM and WRC, with calendar and results.",
-    "Races of the series you follow appear in the sports row on Home; click to watch on a matching channel.",
-    "New sports banners, including NCAA Football and Basketball (men and women).",
-    "F1, IndyCar and NASCAR: full calendar from ESPN (including 2027); practice and test sessions are left out of the calendar."
-   ]
-  },
-  {
-   "v": "1.0.537",
-   "date": "2026-12-22",
-   "nl": [
-    "Zenderlogo's automatisch uit de verzameling tv-logos (GitHub, bijna 10.000 logo's), gekoppeld op naam en land.",
-    "Instelling bij Playlists: alleen als er geen logo is, altijd voorrang, of uit. Zelf gekozen logo's gaan altijd voor.",
-    "Bij Logo kiezen (app en website) staan voorstellen uit tv-logos bovenaan.",
-    "Multiview: info in de vakken (naam, volume, luidspreker) verdwijnt na 4 seconden; instelbaar: automatisch, altijd of nooit.",
-    "Sport: NCAA Football en NCAA Basketball (mannen en vrouwen) volgen, met de AP Top 25 bovenaan."
-   ],
-   "en": [
-    "Channel logos automatically from the tv-logos collection (GitHub, almost 10,000 logos), matched by name and country.",
-    "Setting under Playlists: only when there's no logo, always first, or off. Logos you pick yourself always win.",
-    "Choose logo (app and website) shows suggestions from tv-logos at the top.",
-    "Multiview: tile info (name, volume, speaker) hides after 4 seconds; setting: auto, always or never.",
-    "Sports: follow NCAA Football and NCAA Basketball (men and women), with the AP Top 25 first."
-   ]
-  },
-  {
-   "v": "1.0.535",
-   "date": "2026-12-22",
-   "nl": [
-    "Zender bewerken op de website: naam, logo-URL en gids (EPG) kiezen, met het live programma van nu en straks.",
-    "Onder elke zender op de website zie je wat er nu op is.",
-    "Nette vensters op de website in plaats van de pop-ups van de browser."
-   ],
-   "en": [
-    "Edit a channel on the website: name, logo URL and guide (EPG), with the live programme now and next.",
-    "Each channel on the website shows what's on now.",
-    "Proper dialogs on the website instead of the browser's pop-ups."
-   ]
-  },
-  {
-   "v": "1.0.534",
-   "date": "2026-12-21",
-   "nl": [
-    "Nieuwe tab YouTube op de website: je YouTube-kanalen toevoegen en verwijderen.",
-    "Kies of je YouTube-kanalen op al je toestellen hetzelfde zijn of per toestel verschillen (ook in de app).",
-    "Zenders op de website: samengevoegde zenders staan één keer, met een label en de versies uitklapbaar."
-   ],
-   "en": [
-    "New YouTube tab on the website: add and remove your YouTube channels.",
-    "Choose whether your YouTube channels are the same on all your devices or differ per device (also in the app).",
-    "Channels on the website: merged channels appear once, with a label and expandable versions."
-   ]
-  },
-  {
-   "v": "1.0.533",
-   "date": "2026-12-21",
-   "nl": [
-    "Licentie per account: je ziet in de app (Instellingen › Account) en op de website welke licentie je hebt.",
-    "Voorbereiding op betaalde functies; er wordt nog niets afgeschermd."
-   ],
-   "en": [
-    "Licence per account: the app (Settings › Account) and the website show which licence you have.",
-    "Groundwork for paid features; nothing is locked yet."
-   ]
-  },
-  {
-   "v": "1.0.532",
-   "date": "2026-12-21",
-   "nl": [
-    "Synchroniseren vanaf de website: knop Nu synchroniseren voor alle toestellen, of per toestel.",
-    "Wijzigingen op de website en op andere toestellen komen meteen door op toestellen die online zijn."
-   ],
-   "en": [
-    "Sync from the website: Sync now button for all devices, or per device.",
-    "Changes on the website and on other devices reach online devices right away."
-   ]
-  },
-  {
-   "v": "1.0.531",
-   "nl": [
-    "Website en app in jouw taal: de website volgt de taal van de app (6 talen), en de taal kies je ook op de website.",
-    "Nieuwe tab Functies op de website: wat er nieuw is per versie en het functieoverzicht.",
-    "Instellen via telefoon nu ook in het Duits, Frans en Spaans."
-   ],
-   "en": [
-    "Website and app in your language: the website follows the app language (6 languages), and you can also pick the language on the website.",
-    "New Functions tab on the website: what's new per version and the feature overview.",
-    "Set up via phone now also in German, French and Spanish."
-   ],
-   "date": "2026-12-21"
-  },
-  {
-   "v": "1.0.530",
-   "nl": [
-    "Thema kiezen op de website; je toestellen nemen het over.",
-    "Website: vaste tabknoppen, nieuwe tabvolgorde en je logo op de stadionposter.",
-    "Instellen via telefoon in dezelfde stijl, met tabs en je themakleuren.",
-    "Google Drive-sync verwijderd; synchroniseren gaat via je RoffaTV-account of wifi. Updates via Drive blijven."
-   ],
-   "en": [
-    "Pick a theme on the website; your devices take it over.",
-    "Website: fixed tab buttons, new tab order and your logo on the stadium poster.",
-    "Set up via phone in the same style, with tabs and your theme colours.",
-    "Google Drive sync removed; syncing goes through your RoffaTV account or Wi-Fi. Updates via Drive stay."
-   ],
-   "date": "2026-12-21"
-  },
-  {
-   "v": "1.0.529",
-   "nl": [
-    "Website in de stijl van Home, met tabknoppen en de themakleuren van je app."
-   ],
-   "en": [
-    "Website in the style of Home, with tab buttons and your app's theme colours."
-   ],
-   "date": "2026-12-21"
-  },
-  {
-   "v": "1.0.528",
-   "nl": [
-    "Back-uplijst zonder dubbele datum, in de app en op de website."
-   ],
-   "en": [
-    "Backup list without the date shown twice, in the app and on the website."
-   ],
-   "date": "2026-12-21"
-  },
-  {
-   "v": "1.0.527",
-   "nl": [
-    "Vanaf je telefoon een zender naar de tv sturen: cast-icoon in de speler of Afspelen op… in het zendermenu."
-   ],
-   "en": [
-    "Send a channel from your phone to the TV: cast icon in the player or Play on… in the channel menu."
-   ],
-   "date": "2026-12-21"
-  },
-  {
-   "v": "1.0.526",
-   "nl": [
-    "Zender op afstand openen vanaf de website, en online-status van je toestellen."
-   ],
-   "en": [
-    "Open a channel remotely from the website, and the online status of your devices."
-   ],
-   "date": "2026-12-21"
-  },
-  {
-   "v": "1.0.525",
-   "nl": [
-    "Eigen domein app.roffatv.com, privacyverklaring en account verwijderen."
-   ],
-   "en": [
-    "Own domain app.roffatv.com, privacy statement and account deletion."
-   ],
-   "date": "2026-12-21"
-  },
-  {
-   "v": "1.0.524",
-   "nl": [
-    "Playlists en EPG beheren op de website; inloggegevens versleuteld."
-   ],
-   "en": [
-    "Manage playlists and EPG on the website; login details encrypted."
-   ],
-   "date": "2026-12-21"
-  },
-  {
-   "v": "1.0.523",
-   "nl": [
-    "Zenders en groepen beheren op de website: verbergen, hernoemen, sorteren en favorieten."
-   ],
-   "en": [
-    "Manage channels and groups on the website: hide, rename, sort and favourites."
-   ],
-   "date": "2026-12-21"
-  },
-  {
-   "v": "1.0.522",
-   "nl": [
-    "Back-ups in je RoffaTV-account: dagelijks automatisch of zelf maken, en terugzetten."
-   ],
-   "en": [
-    "Backups in your RoffaTV account: automatic every day or made by hand, and restore."
-   ],
-   "date": "2026-12-21"
-  },
-  {
-   "v": "1.0.520",
-   "nl": [
-    "Bij Sync zie je of er via je RoffaTV-account of Google Drive gesynchroniseerd wordt."
-   ],
-   "en": [
-    "Sync shows whether syncing runs through your RoffaTV account or Google Drive."
-   ]
-  },
-  {
-   "v": "1.0.519",
-   "nl": [
-    "Synchroniseren via je RoffaTV-account."
-   ],
-   "en": [
-    "Sync through your RoffaTV account."
-   ]
-  },
-  {
-   "v": "1.0.518",
-   "nl": [
-    "Update-installatie hersteld; link naar de website bij het koppelen."
-   ],
-   "en": [
-    "Update installation fixed; link to the website when linking."
-   ]
-  },
-  {
-   "v": "1.0.517",
-   "nl": [
-    "RoffaTV-account: toestel koppelen met een code of QR-code."
-   ],
-   "en": [
-    "RoffaTV account: link a device with a code or QR code."
-   ]
-  },
-  {
-   "v": "1.0.516",
-   "nl": [
-    "Vastlopen in Films en series opgelost.",
-    "Crashrapport in de taal van de app."
-   ],
-   "en": [
-    "Freeze in Movies and series fixed.",
-    "Crash report in the app language."
-   ]
-  },
-  {
-   "v": "1.0.514",
-   "nl": [
-    "Zenders per competitie met vlag en groep."
-   ],
-   "en": [
-    "Channels per competition with flag and group."
-   ]
-  },
-  {
-   "v": "1.0.513",
-   "nl": [
-    "Matchday-rijen combineren; menuknop verhuisd naar Menustijl."
-   ],
-   "en": [
-    "Combine Matchday rows; menu button moved to Menu style."
-   ]
-  },
-  {
-   "v": "1.0.512",
-   "nl": [
-    "Zenders per competitie samengevoegd; betere landherkenning van zenders."
-   ],
-   "en": [
-    "Channels per competition merged; better country detection of channels."
-   ]
-  },
-  {
-   "v": "1.0.511",
-   "nl": [
-    "Doelpuntenmakers op de banner met alleen de achternaam."
-   ],
-   "en": [
-    "Goal scorers on the banner with surname only."
-   ]
-  },
-  {
-   "v": "1.0.510",
-   "nl": [
-    "Matchday toont niet langer een zender met een andere wedstrijd; gidsteksten netter."
-   ],
-   "en": [
-    "Matchday no longer shows a channel with another match; cleaner guide texts."
-   ]
-  },
-  {
-   "v": "1.0.509",
-   "nl": [
-    "Multiview: geluid en volume per vak."
-   ],
-   "en": [
-    "Multiview: sound and volume per tile."
-   ]
-  },
-  {
-   "v": "1.0.501",
-   "nl": [
-    "DRM-streams met ClearKey zonder ClearKey-blok; geen stil zwart scherm meer."
-   ],
-   "en": [
-    "DRM streams with ClearKey without a ClearKey block; no more silent black screen."
-   ]
-  },
-  {
-   "v": "1.0.497",
-   "nl": [
-    "Headers uit de playlist gelden voor de hele stream, ook na doorsturen."
-   ],
-   "en": [
-    "Headers from the playlist apply to the whole stream, also after redirects."
-   ]
-  },
-  {
-   "v": "1.0.496",
-   "nl": [
-    "Volgen: competities per werelddeel ingedeeld."
-   ],
-   "en": [
-    "Following: competitions grouped by continent."
-   ]
-  }
- ],
- "features": [
-  {
-   "nl": "Playlists en bronnen",
-   "en": "Playlists and sources",
-   "leadNl": "RoffaTV laadt meerdere playlists tegelijk.",
-   "leadEn": "RoffaTV loads several playlists at once.",
-   "items": [
+  "version": "1.0.536",
+  "updated": "2026-12-21",
+  "changes": [
     {
-     "nl": "Drie soorten bronnen: M3U-link, Xtream-login en M3U-bestand.",
-     "en": "Three kinds of sources: M3U link, Xtream login and M3U file."
+      "v": "1.1.028",
+      "date": "2026-12-26",
+      "nl": [
+        "Een zender waarop de wedstrijd zeker in de gids staat, komt nu altijd als eerste op de wedstrijdtegel.",
+        "Waarom niet bevestigd? laat nu zien dat het verstuurd is."
+      ],
+      "en": [
+        "A channel where the match is confirmed in the guide now always comes first on the match tile.",
+        "Why not confirmed? now shows that it was sent."
+      ]
     },
     {
-     "nl": "Per playlist: naam, kleur, eigen User-Agent, en of zenders, films en series worden geladen.",
-     "en": "Per playlist: name, colour, own User-Agent, and whether channels, movies and series load."
+      "v": "1.1.027",
+      "date": "2026-12-26",
+      "nl": [
+        "Wedstrijden worden vaker bevestigd op een zender, ook als de uitzending al eerder begon.",
+        "Nieuw bij een wedstrijd: Waarom niet bevestigd? stuurt de gids rond de aftrap naar RoffaTV, zodat het verbeterd kan worden.",
+        "Zenders met +1 krijgen de gids van de gewone zender, een uur later.",
+        "Zenders zonder gids: met één knop de lijst naar RoffaTV sturen."
+      ],
+      "en": [
+        "Matches are confirmed on a channel more often, also when the broadcast started earlier.",
+        "New for a match: Why not confirmed? sends the guide around kick-off to RoffaTV so it can be improved.",
+        "+1 channels get the guide of the regular channel, one hour later.",
+        "Channels without guide: send the list to RoffaTV with one button."
+      ]
     },
     {
-     "nl": "Logo's overnemen van een andere playlist.",
-     "en": "Take over logos from another playlist."
+      "v": "1.1.025",
+      "date": "2026-12-26",
+      "nl": [
+        "Nieuw: aanvullende gids per land. Zenders zonder gids krijgen automatisch programma's uit een compacte landgids (o.a. Brazilië, Italië, Duitsland, Spanje, Portugal, VK, Turkije en Bulgarije). Uit te zetten in Instellingen › EPG.",
+        "Zenders met labels als (P) of (D) achter de naam worden beter aan de gids gekoppeld.",
+        "Het logo in het opstartscherm staat weer in de juiste verhouding."
+      ],
+      "en": [
+        "New: extra guide per country. Channels without a guide automatically get programmes from a compact country guide (incl. Brazil, Italy, Germany, Spain, Portugal, UK, Turkey and Bulgaria). Can be turned off in Settings › EPG.",
+        "Channels with labels like (P) or (D) after the name are matched to the guide better.",
+        "The logo on the splash screen has the correct proportions again."
+      ]
     },
     {
-     "nl": "Dubbele zenders samengevoegd; de app kiest de beste kwaliteit.",
-     "en": "Duplicate channels merged; the app picks the best quality."
+      "v": "1.1.021",
+      "date": "2026-12-25",
+      "nl": [
+        "Opgelost: sinds 1.1.017 kon de app na een herstart of update niet meer openen. Je hoeft je appgegevens niet meer te wissen."
+      ],
+      "en": [
+        "Fixed: since 1.1.017 the app could fail to open after a restart or update. You no longer need to clear the app data."
+      ]
     },
     {
-     "nl": "DASH en DRM: Widevine, PlayReady en ClearKey.",
-     "en": "DASH and DRM: Widevine, PlayReady and ClearKey."
+      "v": "1.1.020",
+      "date": "2026-12-25",
+      "nl": [
+        "Na het aanzetten van de tv wacht RoffaTV op het netwerk voordat de laatste zender start.",
+        "Start de zender bij het openen niet, dan ga je terug naar het startscherm in plaats van een zwart scherm.",
+        "Veilig opstarten zet ook het startscherm terug op Home."
+      ],
+      "en": [
+        "After the TV is switched on, RoffaTV waits for the network before starting the last channel.",
+        "If the channel doesn't start when opening the app, you go back to the home screen instead of a black screen.",
+        "Safe mode also resets the start screen to Home."
+      ]
     },
     {
-     "nl": "Headers per stream (User-Agent, Referer), ook na doorsturen.",
-     "en": "Headers per stream (User-Agent, Referer), also after redirects."
+      "v": "1.1.019",
+      "date": "2026-12-25",
+      "nl": [
+        "Crasht de app twee keer achter elkaar bij het opstarten, dan start hij veilig op: tijdelijke gegevens worden gewist, je account en instellingen blijven bewaard.",
+        "Crashmeldingen worden (alleen technisch, zonder persoonlijke gegevens) naar de RoffaTV-server gestuurd, zodat fouten sneller opgelost kunnen worden."
+      ],
+      "en": [
+        "If the app crashes twice in a row on startup, it starts in safe mode: temporary data is cleared, your account and settings are kept.",
+        "Crash reports (technical only, no personal data) are sent to the RoffaTV server so problems can be fixed faster."
+      ]
     },
     {
-     "nl": "Eigen cache: grote playlists laden snel.",
-     "en": "Own cache: large playlists load fast."
+      "v": "1.1.018",
+      "date": "2026-12-24",
+      "nl": [
+        "Het nieuwe logo nu ook in het opstartscherm op Android 12 en nieuwer."
+      ],
+      "en": [
+        "The new logo now also on the splash screen on Android 12 and newer."
+      ]
+    },
+    {
+      "v": "1.1.017",
+      "date": "2026-12-24",
+      "nl": [
+        "Nieuwe YouTube-banner: de volledige thumbnail groot in beeld, de titel onder het logo.",
+        "Matchday-tegel opnieuw ingedeeld: bal en naam netjes in het midden.",
+        "Klokgrootte Klein is weer te kiezen.",
+        "Banners laden sneller.",
+        "Nieuwe instelling Lichte weergave: sneller op tv-boxen met weinig geheugen (standaard uit).",
+        "Staan er twee RoffaTV-versies op je toestel, dan wordt de andere op de achtergrond gesloten."
+      ],
+      "en": [
+        "New YouTube banner: the full thumbnail shown large, the title below the logo.",
+        "Matchday tile redesigned: ball and name neatly centred.",
+        "Clock size Small can be selected again.",
+        "Banners load faster.",
+        "New setting Lite display: faster on low-memory TV boxes (off by default).",
+        "If two RoffaTV versions are installed, the other one is closed in the background."
+      ]
+    },
+    {
+      "v": "1.1.007",
+      "date": "2026-12-24",
+      "nl": [
+        "Technische update, geen nieuwe functies."
+      ],
+      "en": [
+        "Technical update, no new features."
+      ]
+    },
+    {
+      "v": "1.1.006",
+      "date": "2026-12-23",
+      "nl": [
+        "Banners voor Favorieten, Live TV en Matchday bijgewerkt."
+      ],
+      "en": [
+        "Updated banners for Favourites, Live TV and Matchday."
+      ]
+    },
+    {
+      "v": "1.1.005",
+      "date": "2026-12-23",
+      "nl": [
+        "Nieuwe banners voor Favorieten, Live TV en Matchday."
+      ],
+      "en": [
+        "New banners for Favourites, Live TV and Matchday."
+      ]
+    },
+    {
+      "v": "1.1.004",
+      "date": "2026-12-23",
+      "nl": [
+        "Nieuw app-icoon, tv-launcherbanner en opstartscherm.",
+        "Het nieuwe logo ook op de stadionborden, in de Alle sporten-achtergrond en op de tv's in de Favorieten-, Live TV- en Matchday-banners.",
+        "Nieuw thema: RoffaTV Green (navy en donkergroen, met goud en limoen)."
+      ],
+      "en": [
+        "New app icon, TV launcher banner and splash screen.",
+        "The new logo also on the stadium boards, in the All sports background and on the TVs in the Favourites, Live TV and Matchday banners.",
+        "New theme: RoffaTV Green (navy and dark green, with gold and lime)."
+      ]
+    },
+    {
+      "v": "1.1.002",
+      "date": "2026-12-23",
+      "nl": [
+        "Nieuw RoffaTV-logo, in de app, op de website en op de telefoonpagina."
+      ],
+      "en": [
+        "New RoffaTV logo, in the app, on the website and on the phone page."
+      ]
+    },
+    {
+      "v": "1.1.001",
+      "date": "2026-12-23",
+      "nl": [
+        "Na elke update toont de app eenmalig wat er nieuw is; ook terug te lezen via Instellingen › Algemeen › Over (OK).",
+        "Wijzigingen vanaf de website worden precies één keer uitgevoerd; geen herhaalde melding meer bij een YouTube-kanaal dat er al stond."
+      ],
+      "en": [
+        "After every update the app shows once what's new; you can also read it via Settings › General › About (OK).",
+        "Changes from the website are applied exactly once; no more repeated message for a YouTube channel that was already added."
+      ]
+    },
+    {
+      "v": "1.1.000",
+      "date": "2026-12-23",
+      "nl": [
+        "Nieuwe versiereeks 1.1. De publieke versie is bijgewerkt met alles van de afgelopen weken: verplicht (gratis) account, levenslang gratis op 5 toestellen, alle nieuwe sporten (tennis, golf, motorsport, vechtsporten, rugby, AFL, NCAA, WNBA) en volgen via de website."
+      ],
+      "en": [
+        "New version series 1.1. The public version now includes everything from the past weeks: required (free) account, free for life on 5 devices, all new sports (tennis, golf, motorsport, combat sports, rugby, AFL, NCAA, WNBA) and following from the website."
+      ]
+    },
+    {
+      "v": "1.0.552",
+      "date": "2026-12-23",
+      "nl": [
+        "Na ontkoppelen (in de app of op de website) verschijnt het koppelscherm meteen, niet pas na herstarten."
+      ],
+      "en": [
+        "After unlinking (in the app or on the website) the link screen appears right away, not only after a restart."
+      ]
+    },
+    {
+      "v": "1.0.551",
+      "date": "2026-12-23",
+      "nl": [
+        "RoffaTV is levenslang gratis: elk account krijgt een levenslange licentie voor 5 toestellen, ook als er later een betaalde versie komt.",
+        "Een account is nu verplicht: een nieuw toestel toont eerst een koppelscherm met code en QR-code; daarna start de app."
+      ],
+      "en": [
+        "RoffaTV is free for life: every account gets a lifetime licence for 5 devices, even if a paid version comes later.",
+        "An account is now required: a new device first shows a link screen with code and QR code; then the app starts."
+      ]
+    },
+    {
+      "v": "1.0.550",
+      "date": "2026-12-22",
+      "nl": [
+        "Website: ook nationale elftallen volgen (198 landen); alles wat je in de app volgt kan nu ook via de website."
+      ],
+      "en": [
+        "Website: follow national teams too (198 countries); everything you can follow in the app can now be followed on the website."
+      ]
+    },
+    {
+      "v": "1.0.549",
+      "date": "2026-12-22",
+      "nl": [
+        "Website: nieuw tabblad Sport om teams, competities, tours en klassen te volgen en ontvolgen (ook favoriet ♥).",
+        "Je toestellen nemen de wijzigingen over zodra ze online zijn; de website toont altijd wat de app volgt."
+      ],
+      "en": [
+        "Website: new Sports tab to follow and unfollow teams, competitions, tours and series (including favourite ♥).",
+        "Your devices apply the changes as soon as they are online; the website always shows what the app follows."
+      ]
+    },
+    {
+      "v": "1.0.548",
+      "date": "2026-12-22",
+      "nl": [
+        "Eigen banners voor DP World Tour en LIV Golf: nu heeft elke competitie een eigen banner."
+      ],
+      "en": [
+        "Own banners for DP World Tour and LIV Golf: every competition now has its own banner."
+      ]
+    },
+    {
+      "v": "1.0.547",
+      "date": "2026-12-22",
+      "nl": [
+        "Nieuwe sporten: rugby (Six Nations, WK rugby, Premiership), Australian football (AFL), WNBA, NCAA ijshockey en NCAA honkbal.",
+        "Eigen banners voor bijna alle competities: NASCAR, IndyCar, PGA, LPGA, PFL, Bellator, KSW, rugby, AFL, WNBA en NCAA."
+      ],
+      "en": [
+        "New sports: rugby (Six Nations, Rugby World Cup, Premiership), Australian football (AFL), WNBA, NCAA ice hockey and NCAA baseball.",
+        "Own banners for almost every competition: NASCAR, IndyCar, PGA, LPGA, PFL, Bellator, KSW, rugby, AFL, WNBA and NCAA."
+      ]
+    },
+    {
+      "v": "1.0.546",
+      "date": "2026-12-22",
+      "nl": [
+        "Vechtsporten: ook Bellator en KSW, met kalender, uitslagen en fight card."
+      ],
+      "en": [
+        "Combat sports: Bellator and KSW added, with calendar, results and fight card."
+      ]
+    },
+    {
+      "v": "1.0.545",
+      "date": "2026-12-22",
+      "nl": [
+        "Fight card: smaller venster met dichte achtergrond, hoofdgevecht met grote foto's tegenover elkaar, overige gevechten compact met kleine foto's.",
+        "Winnaar met gouden rand, verliezer grijs; geen nep-tijden meer per gevecht.",
+        "Golf-leaderboard met foto's van de spelers."
+      ],
+      "en": [
+        "Fight card: narrower window with solid background, main event with large photos facing each other, other bouts compact with small photos.",
+        "Winner with a gold ring, loser greyed out; no more fake times per bout.",
+        "Golf leaderboard with player photos."
+      ]
+    },
+    {
+      "v": "1.0.544",
+      "date": "2026-12-22",
+      "nl": [
+        "Vechtsporten: volg UFC en PFL, met kalender en de winnaar van het hoofdgevecht.",
+        "Fight card: alle gevechten van een event met gewichtsklasse, records, winnaar, en hoe en in welke ronde het eindigde.",
+        "Golf: leaderboard met alle spelers, score per ronde en (live) de hole; op Home de top 3."
+      ],
+      "en": [
+        "Combat sports: follow UFC and PFL, with calendar and the main event winner.",
+        "Fight card: every bout of an event with weight class, records, winner, and how and in which round it ended.",
+        "Golf: leaderboard with all players, score per round and (live) the hole; top 3 on Home."
+      ]
+    },
+    {
+      "v": "1.0.543",
+      "date": "2026-12-22",
+      "nl": [
+        "Golf: volg de PGA Tour, LPGA, DP World Tour en LIV Golf, met kalender, leider tijdens het toernooi en winnaar.",
+        "Tennis: landvlag bij spelers zonder foto en hun plaats op de wereldranglijst.",
+        "Motorsport: geen dubbel icoon meer in de lijst."
+      ],
+      "en": [
+        "Golf: follow the PGA Tour, LPGA, DP World Tour and LIV Golf, with calendar, leader during the tournament and winner.",
+        "Tennis: country flag for players without a photo, plus their world ranking position.",
+        "Motorsport: no more double icon in the list."
+      ]
+    },
+    {
+      "v": "1.0.542",
+      "date": "2026-12-22",
+      "nl": [
+        "Tennis: volg ATP- en WTA-spelers (wereldranglijst, top 150) of de hele tour.",
+        "Partijen als wedstrijdkaarten met setstand en live games per set: gevolgde spelers, top 10 en alles vanaf de kwartfinale."
+      ],
+      "en": [
+        "Tennis: follow ATP and WTA players (world ranking, top 150) or the whole tour.",
+        "Matches as match cards with set score and live games per set: followed players, top 10 and everything from the quarter-finals."
+      ]
+    },
+    {
+      "v": "1.0.541",
+      "date": "2026-12-22",
+      "nl": [
+        "Motorsport alleen nog met volledige kalender via ESPN: Formule 1, IndyCar, NASCAR Cup, en nieuw NASCAR O'Reilly en NASCAR Truck.",
+        "MotoGP, Formule E, WEC, DTM en WRC zijn weggehaald (geen volledige kalender beschikbaar)."
+      ],
+      "en": [
+        "Motorsport now only with a full ESPN calendar: Formula 1, IndyCar, NASCAR Cup, plus new NASCAR O'Reilly and NASCAR Truck.",
+        "MotoGP, Formula E, WEC, DTM and WRC were removed (no full calendar available)."
+      ]
+    },
+    {
+      "v": "1.0.540",
+      "date": "2026-12-22",
+      "nl": [
+        "Motorsport: volg Formule 1, MotoGP, IndyCar, NASCAR, Formule E, WEC, DTM en WRC, met kalender en uitslagen.",
+        "Races van je gevolgde klassen staan op Home in de sportrij; klikken kijkt op een passende zender.",
+        "Nieuwe sportbanners, ook voor NCAA Football en Basketball (mannen en vrouwen).",
+        "F1, IndyCar en NASCAR: volledige kalender via ESPN (ook 2027); trainingen en testdagen staan niet meer in de kalender."
+      ],
+      "en": [
+        "Motorsport: follow Formula 1, MotoGP, IndyCar, NASCAR, Formula E, WEC, DTM and WRC, with calendar and results.",
+        "Races of the series you follow appear in the sports row on Home; click to watch on a matching channel.",
+        "New sports banners, including NCAA Football and Basketball (men and women).",
+        "F1, IndyCar and NASCAR: full calendar from ESPN (including 2027); practice and test sessions are left out of the calendar."
+      ]
+    },
+    {
+      "v": "1.0.537",
+      "date": "2026-12-22",
+      "nl": [
+        "Zenderlogo's automatisch uit de verzameling tv-logos (GitHub, bijna 10.000 logo's), gekoppeld op naam en land.",
+        "Instelling bij Playlists: alleen als er geen logo is, altijd voorrang, of uit. Zelf gekozen logo's gaan altijd voor.",
+        "Bij Logo kiezen (app en website) staan voorstellen uit tv-logos bovenaan.",
+        "Multiview: info in de vakken (naam, volume, luidspreker) verdwijnt na 4 seconden; instelbaar: automatisch, altijd of nooit.",
+        "Sport: NCAA Football en NCAA Basketball (mannen en vrouwen) volgen, met de AP Top 25 bovenaan."
+      ],
+      "en": [
+        "Channel logos automatically from the tv-logos collection (GitHub, almost 10,000 logos), matched by name and country.",
+        "Setting under Playlists: only when there's no logo, always first, or off. Logos you pick yourself always win.",
+        "Choose logo (app and website) shows suggestions from tv-logos at the top.",
+        "Multiview: tile info (name, volume, speaker) hides after 4 seconds; setting: auto, always or never.",
+        "Sports: follow NCAA Football and NCAA Basketball (men and women), with the AP Top 25 first."
+      ]
+    },
+    {
+      "v": "1.0.535",
+      "date": "2026-12-22",
+      "nl": [
+        "Zender bewerken op de website: naam, logo-URL en gids (EPG) kiezen, met het live programma van nu en straks.",
+        "Onder elke zender op de website zie je wat er nu op is.",
+        "Nette vensters op de website in plaats van de pop-ups van de browser."
+      ],
+      "en": [
+        "Edit a channel on the website: name, logo URL and guide (EPG), with the live programme now and next.",
+        "Each channel on the website shows what's on now.",
+        "Proper dialogs on the website instead of the browser's pop-ups."
+      ]
+    },
+    {
+      "v": "1.0.534",
+      "date": "2026-12-21",
+      "nl": [
+        "Nieuwe tab YouTube op de website: je YouTube-kanalen toevoegen en verwijderen.",
+        "Kies of je YouTube-kanalen op al je toestellen hetzelfde zijn of per toestel verschillen (ook in de app).",
+        "Zenders op de website: samengevoegde zenders staan één keer, met een label en de versies uitklapbaar."
+      ],
+      "en": [
+        "New YouTube tab on the website: add and remove your YouTube channels.",
+        "Choose whether your YouTube channels are the same on all your devices or differ per device (also in the app).",
+        "Channels on the website: merged channels appear once, with a label and expandable versions."
+      ]
+    },
+    {
+      "v": "1.0.533",
+      "date": "2026-12-21",
+      "nl": [
+        "Licentie per account: je ziet in de app (Instellingen › Account) en op de website welke licentie je hebt.",
+        "Voorbereiding op betaalde functies; er wordt nog niets afgeschermd."
+      ],
+      "en": [
+        "Licence per account: the app (Settings › Account) and the website show which licence you have.",
+        "Groundwork for paid features; nothing is locked yet."
+      ]
+    },
+    {
+      "v": "1.0.532",
+      "date": "2026-12-21",
+      "nl": [
+        "Synchroniseren vanaf de website: knop Nu synchroniseren voor alle toestellen, of per toestel.",
+        "Wijzigingen op de website en op andere toestellen komen meteen door op toestellen die online zijn."
+      ],
+      "en": [
+        "Sync from the website: Sync now button for all devices, or per device.",
+        "Changes on the website and on other devices reach online devices right away."
+      ]
+    },
+    {
+      "v": "1.0.531",
+      "nl": [
+        "Website en app in jouw taal: de website volgt de taal van de app (6 talen), en de taal kies je ook op de website.",
+        "Nieuwe tab Functies op de website: wat er nieuw is per versie en het functieoverzicht.",
+        "Instellen via telefoon nu ook in het Duits, Frans en Spaans."
+      ],
+      "en": [
+        "Website and app in your language: the website follows the app language (6 languages), and you can also pick the language on the website.",
+        "New Functions tab on the website: what's new per version and the feature overview.",
+        "Set up via phone now also in German, French and Spanish."
+      ],
+      "date": "2026-12-21"
+    },
+    {
+      "v": "1.0.530",
+      "nl": [
+        "Thema kiezen op de website; je toestellen nemen het over.",
+        "Website: vaste tabknoppen, nieuwe tabvolgorde en je logo op de stadionposter.",
+        "Instellen via telefoon in dezelfde stijl, met tabs en je themakleuren.",
+        "Google Drive-sync verwijderd; synchroniseren gaat via je RoffaTV-account of wifi. Updates via Drive blijven."
+      ],
+      "en": [
+        "Pick a theme on the website; your devices take it over.",
+        "Website: fixed tab buttons, new tab order and your logo on the stadium poster.",
+        "Set up via phone in the same style, with tabs and your theme colours.",
+        "Google Drive sync removed; syncing goes through your RoffaTV account or Wi-Fi. Updates via Drive stay."
+      ],
+      "date": "2026-12-21"
+    },
+    {
+      "v": "1.0.529",
+      "nl": [
+        "Website in de stijl van Home, met tabknoppen en de themakleuren van je app."
+      ],
+      "en": [
+        "Website in the style of Home, with tab buttons and your app's theme colours."
+      ],
+      "date": "2026-12-21"
+    },
+    {
+      "v": "1.0.528",
+      "nl": [
+        "Back-uplijst zonder dubbele datum, in de app en op de website."
+      ],
+      "en": [
+        "Backup list without the date shown twice, in the app and on the website."
+      ],
+      "date": "2026-12-21"
+    },
+    {
+      "v": "1.0.527",
+      "nl": [
+        "Vanaf je telefoon een zender naar de tv sturen: cast-icoon in de speler of Afspelen op… in het zendermenu."
+      ],
+      "en": [
+        "Send a channel from your phone to the TV: cast icon in the player or Play on… in the channel menu."
+      ],
+      "date": "2026-12-21"
+    },
+    {
+      "v": "1.0.526",
+      "nl": [
+        "Zender op afstand openen vanaf de website, en online-status van je toestellen."
+      ],
+      "en": [
+        "Open a channel remotely from the website, and the online status of your devices."
+      ],
+      "date": "2026-12-21"
+    },
+    {
+      "v": "1.0.525",
+      "nl": [
+        "Eigen domein app.roffatv.com, privacyverklaring en account verwijderen."
+      ],
+      "en": [
+        "Own domain app.roffatv.com, privacy statement and account deletion."
+      ],
+      "date": "2026-12-21"
+    },
+    {
+      "v": "1.0.524",
+      "nl": [
+        "Playlists en EPG beheren op de website; inloggegevens versleuteld."
+      ],
+      "en": [
+        "Manage playlists and EPG on the website; login details encrypted."
+      ],
+      "date": "2026-12-21"
+    },
+    {
+      "v": "1.0.523",
+      "nl": [
+        "Zenders en groepen beheren op de website: verbergen, hernoemen, sorteren en favorieten."
+      ],
+      "en": [
+        "Manage channels and groups on the website: hide, rename, sort and favourites."
+      ],
+      "date": "2026-12-21"
+    },
+    {
+      "v": "1.0.522",
+      "nl": [
+        "Back-ups in je RoffaTV-account: dagelijks automatisch of zelf maken, en terugzetten."
+      ],
+      "en": [
+        "Backups in your RoffaTV account: automatic every day or made by hand, and restore."
+      ],
+      "date": "2026-12-21"
+    },
+    {
+      "v": "1.0.520",
+      "nl": [
+        "Bij Sync zie je of er via je RoffaTV-account of Google Drive gesynchroniseerd wordt."
+      ],
+      "en": [
+        "Sync shows whether syncing runs through your RoffaTV account or Google Drive."
+      ]
+    },
+    {
+      "v": "1.0.519",
+      "nl": [
+        "Synchroniseren via je RoffaTV-account."
+      ],
+      "en": [
+        "Sync through your RoffaTV account."
+      ]
+    },
+    {
+      "v": "1.0.518",
+      "nl": [
+        "Update-installatie hersteld; link naar de website bij het koppelen."
+      ],
+      "en": [
+        "Update installation fixed; link to the website when linking."
+      ]
+    },
+    {
+      "v": "1.0.517",
+      "nl": [
+        "RoffaTV-account: toestel koppelen met een code of QR-code."
+      ],
+      "en": [
+        "RoffaTV account: link a device with a code or QR code."
+      ]
+    },
+    {
+      "v": "1.0.516",
+      "nl": [
+        "Vastlopen in Films en series opgelost.",
+        "Crashrapport in de taal van de app."
+      ],
+      "en": [
+        "Freeze in Movies and series fixed.",
+        "Crash report in the app language."
+      ]
+    },
+    {
+      "v": "1.0.514",
+      "nl": [
+        "Zenders per competitie met vlag en groep."
+      ],
+      "en": [
+        "Channels per competition with flag and group."
+      ]
+    },
+    {
+      "v": "1.0.513",
+      "nl": [
+        "Matchday-rijen combineren; menuknop verhuisd naar Menustijl."
+      ],
+      "en": [
+        "Combine Matchday rows; menu button moved to Menu style."
+      ]
+    },
+    {
+      "v": "1.0.512",
+      "nl": [
+        "Zenders per competitie samengevoegd; betere landherkenning van zenders."
+      ],
+      "en": [
+        "Channels per competition merged; better country detection of channels."
+      ]
+    },
+    {
+      "v": "1.0.511",
+      "nl": [
+        "Doelpuntenmakers op de banner met alleen de achternaam."
+      ],
+      "en": [
+        "Goal scorers on the banner with surname only."
+      ]
+    },
+    {
+      "v": "1.0.510",
+      "nl": [
+        "Matchday toont niet langer een zender met een andere wedstrijd; gidsteksten netter."
+      ],
+      "en": [
+        "Matchday no longer shows a channel with another match; cleaner guide texts."
+      ]
+    },
+    {
+      "v": "1.0.509",
+      "nl": [
+        "Multiview: geluid en volume per vak."
+      ],
+      "en": [
+        "Multiview: sound and volume per tile."
+      ]
+    },
+    {
+      "v": "1.0.501",
+      "nl": [
+        "DRM-streams met ClearKey zonder ClearKey-blok; geen stil zwart scherm meer."
+      ],
+      "en": [
+        "DRM streams with ClearKey without a ClearKey block; no more silent black screen."
+      ]
+    },
+    {
+      "v": "1.0.497",
+      "nl": [
+        "Headers uit de playlist gelden voor de hele stream, ook na doorsturen."
+      ],
+      "en": [
+        "Headers from the playlist apply to the whole stream, also after redirects."
+      ]
+    },
+    {
+      "v": "1.0.496",
+      "nl": [
+        "Volgen: competities per werelddeel ingedeeld."
+      ],
+      "en": [
+        "Following: competitions grouped by continent."
+      ]
     }
-   ]
-  },
-  {
-   "nl": "Tv-gids en zenders",
-   "en": "TV guide and channels",
-   "leadNl": "",
-   "leadEn": "",
-   "items": [
+  ],
+  "features": [
     {
-     "nl": "EPG uit XMLTV; de gids van een Xtream-account komt er vanzelf bij.",
-     "en": "EPG from XMLTV; an Xtream account's guide is added automatically."
+      "nl": "Playlists en bronnen",
+      "en": "Playlists and sources",
+      "leadNl": "RoffaTV laadt meerdere playlists tegelijk.",
+      "leadEn": "RoffaTV loads several playlists at once.",
+      "items": [
+        {
+          "nl": "Drie soorten bronnen: M3U-link, Xtream-login en M3U-bestand.",
+          "en": "Three kinds of sources: M3U link, Xtream login and M3U file."
+        },
+        {
+          "nl": "Per playlist: naam, kleur, eigen User-Agent, en of zenders, films en series worden geladen.",
+          "en": "Per playlist: name, colour, own User-Agent, and whether channels, movies and series load."
+        },
+        {
+          "nl": "Logo's overnemen van een andere playlist.",
+          "en": "Take over logos from another playlist."
+        },
+        {
+          "nl": "Dubbele zenders samengevoegd; de app kiest de beste kwaliteit.",
+          "en": "Duplicate channels merged; the app picks the best quality."
+        },
+        {
+          "nl": "DASH en DRM: Widevine, PlayReady en ClearKey.",
+          "en": "DASH and DRM: Widevine, PlayReady and ClearKey."
+        },
+        {
+          "nl": "Headers per stream (User-Agent, Referer), ook na doorsturen.",
+          "en": "Headers per stream (User-Agent, Referer), also after redirects."
+        },
+        {
+          "nl": "Eigen cache: grote playlists laden snel.",
+          "en": "Own cache: large playlists load fast."
+        }
+      ]
     },
     {
-     "nl": "Rastergids met tijdlijn, herinneringen en terugkijken.",
-     "en": "Grid guide with timeline, reminders and catch-up."
+      "nl": "Tv-gids en zenders",
+      "en": "TV guide and channels",
+      "leadNl": "",
+      "leadEn": "",
+      "items": [
+        {
+          "nl": "EPG uit XMLTV; de gids van een Xtream-account komt er vanzelf bij.",
+          "en": "EPG from XMLTV; an Xtream account's guide is added automatically."
+        },
+        {
+          "nl": "Rastergids met tijdlijn, herinneringen en terugkijken.",
+          "en": "Grid guide with timeline, reminders and catch-up."
+        },
+        {
+          "nl": "Per zender: gids, logo, naam, verbergen en een tegelafbeelding.",
+          "en": "Per channel: guide, logo, name, hide and a tile image."
+        },
+        {
+          "nl": "Automatisch zenderlogo's uit de verzameling tv-logos, op naam en land.",
+          "en": "Automatic channel logos from the tv-logos collection, by name and country."
+        },
+        {
+          "nl": "Groepen tonen, verbergen en sorteren.",
+          "en": "Show, hide and sort groups."
+        },
+        {
+          "nl": "Favorieten met eigen volgorde, en Recent bekeken.",
+          "en": "Favourites with own order, and Recently watched."
+        }
+      ]
     },
     {
-     "nl": "Per zender: gids, logo, naam, verbergen en een tegelafbeelding.",
-     "en": "Per channel: guide, logo, name, hide and a tile image."
+      "nl": "Speler en multiview",
+      "en": "Player and multiview",
+      "leadNl": "",
+      "leadEn": "",
+      "items": [
+        {
+          "nl": "Infopaneel met programma, streaminfo en snelle knoppen.",
+          "en": "Info panel with programme, stream info and quick buttons."
+        },
+        {
+          "nl": "Beeldverhouding, audiospoor, ondertitels (ook OpenSubtitles) en resolutie kiezen.",
+          "en": "Aspect ratio, audio track, subtitles (also OpenSubtitles) and resolution."
+        },
+        {
+          "nl": "Automatisch herstel en duidelijke foutmeldingen met streamlog.",
+          "en": "Automatic recovery and clear error messages with stream log."
+        },
+        {
+          "nl": "Multiview: tot vier zenders, met geluid en volume per vak.",
+          "en": "Multiview: up to four channels, with sound and volume per tile."
+        },
+        {
+          "nl": "Info in de multiview-vakken automatisch verbergen.",
+          "en": "Auto-hide the info on multiview tiles."
+        },
+        {
+          "nl": "Zender naar een ander toestel sturen (cast-icoon).",
+          "en": "Send a channel to another device (cast icon)."
+        }
+      ]
     },
     {
-     "nl": "Automatisch zenderlogo's uit de verzameling tv-logos, op naam en land.",
-     "en": "Automatic channel logos from the tv-logos collection, by name and country."
+      "nl": "Opnemen",
+      "en": "Recording",
+      "leadNl": "In alle versies neem je op het toestel zelf op.",
+      "leadEn": "All versions record on the device itself.",
+      "items": [
+        {
+          "nl": "Live opnemen en opnames plannen vanuit de gids.",
+          "en": "Record live and schedule recordings from the guide."
+        },
+        {
+          "nl": "Opnames-rij op Home met scherpe thumbnails.",
+          "en": "Recordings row on Home with sharp thumbnails."
+        }
+      ]
     },
     {
-     "nl": "Groepen tonen, verbergen en sorteren.",
-     "en": "Show, hide and sort groups."
+      "nl": "Films en series",
+      "en": "Movies and series",
+      "leadNl": "",
+      "leadEn": "",
+      "items": [
+        {
+          "nl": "VOD uit je playlist met posters, seizoenen en afleveringen.",
+          "en": "VOD from your playlist with posters, seasons and episodes."
+        },
+        {
+          "nl": "TMDB-rijen zoals Populair en Trending, met trailer.",
+          "en": "TMDB rows like Popular and Trending, with trailer."
+        },
+        {
+          "nl": "Verder kijken, ook met Stremio.",
+          "en": "Continue watching, also with Stremio."
+        }
+      ]
     },
     {
-     "nl": "Favorieten met eigen volgorde, en Recent bekeken.",
-     "en": "Favourites with own order, and Recently watched."
+      "nl": "Home",
+      "en": "Home",
+      "leadNl": "",
+      "leadEn": "",
+      "items": [
+        {
+          "nl": "Banner die meebeweegt met de gekozen tegel.",
+          "en": "Banner that follows the selected tile."
+        },
+        {
+          "nl": "Snelkoppelingen naar schermen en apps, en een app-lade.",
+          "en": "Shortcuts to screens and apps, and an app drawer."
+        },
+        {
+          "nl": "Rijen te verbergen, sorteren en combineren.",
+          "en": "Rows can be hidden, sorted and combined."
+        },
+        {
+          "nl": "Eigen stijl: 34 thema's, accentkleur en eigen thema.",
+          "en": "Own style: 34 themes, accent colour and custom theme."
+        }
+      ]
+    },
+    {
+      "nl": "Sport en Matchday",
+      "en": "Sports and Matchday",
+      "leadNl": "",
+      "leadEn": "",
+      "items": [
+        {
+          "nl": "Teams en competities volgen, ingedeeld per werelddeel.",
+          "en": "Follow teams and competitions, grouped by continent."
+        },
+        {
+          "nl": "NFL, NBA, NHL en MLB in alle versies.",
+          "en": "NFL, NBA, NHL and MLB in all versions."
+        },
+        {
+          "nl": "NCAA Football en Basketball (mannen en vrouwen), met AP Top 25.",
+          "en": "NCAA Football and Basketball (men and women), with the AP Top 25."
+        },
+        {
+          "nl": "Motorsport: Formule 1, IndyCar en NASCAR (Cup, O'Reilly, Truck), met kalender en winnaars.",
+          "en": "Motorsport: Formula 1, IndyCar and NASCAR (Cup, O'Reilly, Truck), with calendar and winners."
+        },
+        {
+          "nl": "Tennis: ATP en WTA, spelers volgen, live setstand.",
+          "en": "Tennis: ATP and WTA, follow players, live set score."
+        },
+        {
+          "nl": "Golf: PGA Tour, LPGA, DP World Tour en LIV.",
+          "en": "Golf: PGA Tour, LPGA, DP World Tour and LIV."
+        },
+        {
+          "nl": "Vechtsporten: UFC, PFL, Bellator en KSW met fight card.",
+          "en": "Combat sports: UFC, PFL, Bellator and KSW with fight card."
+        },
+        {
+          "nl": "Rugby, AFL, WNBA, NCAA ijshockey en honkbal.",
+          "en": "Rugby, AFL, WNBA, NCAA ice hockey and baseball."
+        },
+        {
+          "nl": "Matchday-tegel en -banner met aftelling en live-bolletje.",
+          "en": "Matchday tile and banner with countdown and live dot."
+        },
+        {
+          "nl": "Wedstrijdcentrum: opstellingen, doelpunten, stand en stadion.",
+          "en": "Match centre: line-ups, goals, table and stadium."
+        },
+        {
+          "nl": "Herinneringen en goal-meldingen met geluid.",
+          "en": "Reminders and goal alerts with sound."
+        }
+      ]
+    },
+    {
+      "nl": "Telefoon, sync en updates",
+      "en": "Phone, sync and updates",
+      "leadNl": "",
+      "leadEn": "",
+      "items": [
+        {
+          "nl": "Telefoonindeling met live tv, sport, films en series.",
+          "en": "Phone layout with live TV, sports, movies and series."
+        },
+        {
+          "nl": "Synchroniseren via je RoffaTV-account, of via wifi in huis.",
+          "en": "Sync through your RoffaTV account, or via Wi-Fi at home."
+        },
+        {
+          "nl": "Instellen via telefoon: playlists, EPG, tegels, snelkoppelingen, YouTube en back-up.",
+          "en": "Set up via phone: playlists, EPG, tiles, shortcuts, YouTube and backup."
+        },
+        {
+          "nl": "Updates via Google Drive; de app start zichzelf opnieuw.",
+          "en": "Updates via Google Drive; the app restarts itself."
+        },
+        {
+          "nl": "Zes talen: Nederlands, Engels, Portugees, Duits, Frans en Spaans.",
+          "en": "Six languages: Dutch, English, Portuguese, German, French and Spanish."
+        }
+      ]
+    },
+    {
+      "nl": "RoffaTV-account en website",
+      "en": "RoffaTV account and website",
+      "leadNl": "Voorlopig alleen in de persoonlijke versie.",
+      "leadEn": "For now only in the personal version.",
+      "items": [
+        {
+          "nl": "Toestel koppelen met een code of QR-code.",
+          "en": "Link a device with a code or QR code."
+        },
+        {
+          "nl": "Back-ups in je account, dagelijks automatisch.",
+          "en": "Backups in your account, automatic every day."
+        },
+        {
+          "nl": "Zenders, groepen, playlists en EPG beheren op de website.",
+          "en": "Manage channels, groups, playlists and EPG on the website."
+        },
+        {
+          "nl": "Per zender logo en gids kiezen op de website, met het live programma.",
+          "en": "Pick a logo and guide per channel on the website, with the live programme."
+        },
+        {
+          "nl": "YouTube-kanalen beheren op de website, overal hetzelfde of per toestel.",
+          "en": "Manage YouTube channels on the website, the same everywhere or per device."
+        },
+        {
+          "nl": "Wijzigingen komen meteen door op toestellen die online zijn; synchroniseren kan ook vanaf de website.",
+          "en": "Changes reach online devices right away; you can also start a sync from the website."
+        },
+        {
+          "nl": "Thema en taal kiezen op de website; je toestellen nemen het over.",
+          "en": "Pick theme and language on the website; your devices take it over."
+        },
+        {
+          "nl": "Online-status en zender op afstand openen.",
+          "en": "Online status and open a channel remotely."
+        },
+        {
+          "nl": "Privacyverklaring en account zelf verwijderen.",
+          "en": "Privacy statement and delete your account yourself."
+        },
+        {
+          "nl": "Sport volgen: teams, competities en klassen.",
+          "en": "Follow sports: teams, competitions and series."
+        }
+      ]
     }
-   ]
-  },
-  {
-   "nl": "Speler en multiview",
-   "en": "Player and multiview",
-   "leadNl": "",
-   "leadEn": "",
-   "items": [
-    {
-     "nl": "Infopaneel met programma, streaminfo en snelle knoppen.",
-     "en": "Info panel with programme, stream info and quick buttons."
-    },
-    {
-     "nl": "Beeldverhouding, audiospoor, ondertitels (ook OpenSubtitles) en resolutie kiezen.",
-     "en": "Aspect ratio, audio track, subtitles (also OpenSubtitles) and resolution."
-    },
-    {
-     "nl": "Automatisch herstel en duidelijke foutmeldingen met streamlog.",
-     "en": "Automatic recovery and clear error messages with stream log."
-    },
-    {
-     "nl": "Multiview: tot vier zenders, met geluid en volume per vak.",
-     "en": "Multiview: up to four channels, with sound and volume per tile."
-    },
-    {
-     "nl": "Info in de multiview-vakken automatisch verbergen.",
-     "en": "Auto-hide the info on multiview tiles."
-    },
-    {
-     "nl": "Zender naar een ander toestel sturen (cast-icoon).",
-     "en": "Send a channel to another device (cast icon)."
-    }
-   ]
-  },
-  {
-   "nl": "Opnemen",
-   "en": "Recording",
-   "leadNl": "In alle versies neem je op het toestel zelf op.",
-   "leadEn": "All versions record on the device itself.",
-   "items": [
-    {
-     "nl": "Live opnemen en opnames plannen vanuit de gids.",
-     "en": "Record live and schedule recordings from the guide."
-    },
-    {
-     "nl": "Opnames-rij op Home met scherpe thumbnails.",
-     "en": "Recordings row on Home with sharp thumbnails."
-    }
-   ]
-  },
-  {
-   "nl": "Films en series",
-   "en": "Movies and series",
-   "leadNl": "",
-   "leadEn": "",
-   "items": [
-    {
-     "nl": "VOD uit je playlist met posters, seizoenen en afleveringen.",
-     "en": "VOD from your playlist with posters, seasons and episodes."
-    },
-    {
-     "nl": "TMDB-rijen zoals Populair en Trending, met trailer.",
-     "en": "TMDB rows like Popular and Trending, with trailer."
-    },
-    {
-     "nl": "Verder kijken, ook met Stremio.",
-     "en": "Continue watching, also with Stremio."
-    }
-   ]
-  },
-  {
-   "nl": "Home",
-   "en": "Home",
-   "leadNl": "",
-   "leadEn": "",
-   "items": [
-    {
-     "nl": "Banner die meebeweegt met de gekozen tegel.",
-     "en": "Banner that follows the selected tile."
-    },
-    {
-     "nl": "Snelkoppelingen naar schermen en apps, en een app-lade.",
-     "en": "Shortcuts to screens and apps, and an app drawer."
-    },
-    {
-     "nl": "Rijen te verbergen, sorteren en combineren.",
-     "en": "Rows can be hidden, sorted and combined."
-    },
-    {
-     "nl": "Eigen stijl: 34 thema's, accentkleur en eigen thema.",
-     "en": "Own style: 34 themes, accent colour and custom theme."
-    }
-   ]
-  },
-  {
-   "nl": "Sport en Matchday",
-   "en": "Sports and Matchday",
-   "leadNl": "",
-   "leadEn": "",
-   "items": [
-    {
-     "nl": "Teams en competities volgen, ingedeeld per werelddeel.",
-     "en": "Follow teams and competitions, grouped by continent."
-    },
-    {
-     "nl": "NFL, NBA, NHL en MLB in alle versies.",
-     "en": "NFL, NBA, NHL and MLB in all versions."
-    },
-    {
-     "nl": "NCAA Football en Basketball (mannen en vrouwen), met AP Top 25.",
-     "en": "NCAA Football and Basketball (men and women), with the AP Top 25."
-    },
-    {
-     "nl": "Motorsport: Formule 1, IndyCar en NASCAR (Cup, O'Reilly, Truck), met kalender en winnaars.",
-     "en": "Motorsport: Formula 1, IndyCar and NASCAR (Cup, O'Reilly, Truck), with calendar and winners."
-    },
-    {
-     "nl": "Tennis: ATP en WTA, spelers volgen, live setstand.",
-     "en": "Tennis: ATP and WTA, follow players, live set score."
-    },
-    {
-     "nl": "Golf: PGA Tour, LPGA, DP World Tour en LIV.",
-     "en": "Golf: PGA Tour, LPGA, DP World Tour and LIV."
-    },
-    {
-     "nl": "Vechtsporten: UFC, PFL, Bellator en KSW met fight card.",
-     "en": "Combat sports: UFC, PFL, Bellator and KSW with fight card."
-    },
-    {
-     "nl": "Rugby, AFL, WNBA, NCAA ijshockey en honkbal.",
-     "en": "Rugby, AFL, WNBA, NCAA ice hockey and baseball."
-    },
-    {
-     "nl": "Matchday-tegel en -banner met aftelling en live-bolletje.",
-     "en": "Matchday tile and banner with countdown and live dot."
-    },
-    {
-     "nl": "Wedstrijdcentrum: opstellingen, doelpunten, stand en stadion.",
-     "en": "Match centre: line-ups, goals, table and stadium."
-    },
-    {
-     "nl": "Herinneringen en goal-meldingen met geluid.",
-     "en": "Reminders and goal alerts with sound."
-    }
-   ]
-  },
-  {
-   "nl": "Telefoon, sync en updates",
-   "en": "Phone, sync and updates",
-   "leadNl": "",
-   "leadEn": "",
-   "items": [
-    {
-     "nl": "Telefoonindeling met live tv, sport, films en series.",
-     "en": "Phone layout with live TV, sports, movies and series."
-    },
-    {
-     "nl": "Synchroniseren via je RoffaTV-account, of via wifi in huis.",
-     "en": "Sync through your RoffaTV account, or via Wi-Fi at home."
-    },
-    {
-     "nl": "Instellen via telefoon: playlists, EPG, tegels, snelkoppelingen, YouTube en back-up.",
-     "en": "Set up via phone: playlists, EPG, tiles, shortcuts, YouTube and backup."
-    },
-    {
-     "nl": "Updates via Google Drive; de app start zichzelf opnieuw.",
-     "en": "Updates via Google Drive; the app restarts itself."
-    },
-    {
-     "nl": "Zes talen: Nederlands, Engels, Portugees, Duits, Frans en Spaans.",
-     "en": "Six languages: Dutch, English, Portuguese, German, French and Spanish."
-    }
-   ]
-  },
-  {
-   "nl": "RoffaTV-account en website",
-   "en": "RoffaTV account and website",
-   "leadNl": "Voorlopig alleen in de persoonlijke versie.",
-   "leadEn": "For now only in the personal version.",
-   "items": [
-    {
-     "nl": "Toestel koppelen met een code of QR-code.",
-     "en": "Link a device with a code or QR code."
-    },
-    {
-     "nl": "Back-ups in je account, dagelijks automatisch.",
-     "en": "Backups in your account, automatic every day."
-    },
-    {
-     "nl": "Zenders, groepen, playlists en EPG beheren op de website.",
-     "en": "Manage channels, groups, playlists and EPG on the website."
-    },
-    {
-     "nl": "Per zender logo en gids kiezen op de website, met het live programma.",
-     "en": "Pick a logo and guide per channel on the website, with the live programme."
-    },
-    {
-     "nl": "YouTube-kanalen beheren op de website, overal hetzelfde of per toestel.",
-     "en": "Manage YouTube channels on the website, the same everywhere or per device."
-    },
-    {
-     "nl": "Wijzigingen komen meteen door op toestellen die online zijn; synchroniseren kan ook vanaf de website.",
-     "en": "Changes reach online devices right away; you can also start a sync from the website."
-    },
-    {
-     "nl": "Thema en taal kiezen op de website; je toestellen nemen het over.",
-     "en": "Pick theme and language on the website; your devices take it over."
-    },
-    {
-     "nl": "Online-status en zender op afstand openen.",
-     "en": "Online status and open a channel remotely."
-    },
-    {
-     "nl": "Privacyverklaring en account zelf verwijderen.",
-     "en": "Privacy statement and delete your account yourself."
-    },
-    {
-     "nl": "Sport volgen: teams, competities en klassen.",
-     "en": "Follow sports: teams, competitions and series."
-    }
-   ]
-  }
- ]
+  ]
 }
