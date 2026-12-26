@@ -1,0 +1,174 @@
+#!/usr/bin/env python3
+"""
+RoffaTV 1082: compacte gids per land.
+
+Haalt openbare XMLTV-bronnen per land op, voegt ze samen, schoont de zendernamen op
+("São.Paulo/SP..Premiere.3.br" -> "Premiere 3"), houdt alleen de komende dagen over met titel,
+tijden, categorie en een korte omschrijving, en schrijft:
+  epg/countries/<land>.xml.gz      - de compacte gids
+  roffatv/epg-catalog.json         - catalogus die de app leest (welk land, waar, hoe herkennen)
+Het zware werk gebeurt hier (GitHub Actions), niet op de tv.
+"""
+import gzip, io, json, re, sys, time, urllib.request, unicodedata
+import xml.etree.ElementTree as ET
+from datetime import datetime, timedelta, timezone
+
+RAW = "https://raw.githubusercontent.com/anildooo/anildo-epg/main/"
+
+COUNTRIES = {
+    "br": {
+        "name": "Brasil",
+        "sources": [
+            "https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz",
+            "https://epgshare01.online/epgshare01/epg_ripper_BR2.xml.gz",
+        ],
+        "days": 3,
+        # Hoe de app Braziliaanse zenders in een playlist herkent
+        "match": {"prefixes": ["BR", "BRA", "BRASIL", "BRAZIL"], "groups": ["brasil", "brazil", "brasileir"], "tvgSuffix": ".br"},
+    },
+}
+
+DESC_MAX = 220
+
+
+def fetch(url):
+    req = urllib.request.Request(url, headers={"User-Agent": "RoffaTV-EPG/1.0"})
+    data = urllib.request.urlopen(req, timeout=120).read()
+    if data[:2] == b"\x1f\x8b":
+        data = gzip.decompress(data)
+    return data
+
+
+def clean_name(cid, display):
+    """Leesbare zendernaam: stad/staat-voorvoegsel en landachtervoegsel weg, punten -> spaties."""
+    s = display or cid
+    s = re.sub(r"^[^/]{2,40}/[A-Z]{2}(\.\.|\s+)", "", s)   # "São.Paulo/SP.." of "Belo Horizonte/MG "
+    s = re.sub(r"\.(br|[a-z]{2})$", "", s)            # ".br"
+    s = s.replace(".", " ").replace("³", "").strip()
+    s = re.sub(r"\s+(HD|FHD|UHD|4K|SD|H\.?265)(\s+\d)?$", lambda m: m.group(2) or "", s, flags=re.I)  # kwaliteit weg ("HBO HD 2" -> "HBO 2")
+    s = re.sub(r"\s+", " ", s).strip()
+    return s
+
+
+def key(name):
+    n = unicodedata.normalize("NFD", name.lower())
+    n = "".join(c for c in n if unicodedata.category(c) != "Mn")
+    return re.sub(r"[^a-z0-9]", "", n)
+
+
+def parse_time(s):
+    try:
+        return datetime.strptime(s.strip()[:20], "%Y%m%d%H%M%S %z")
+    except Exception:
+        try:
+            return datetime.strptime(s.strip()[:14], "%Y%m%d%H%M%S").replace(tzinfo=timezone.utc)
+        except Exception:
+            return None
+
+
+def build(code, cfg):
+    now = datetime.now(timezone.utc)
+    t_from, t_to = now - timedelta(hours=4), now + timedelta(days=cfg["days"])
+    channels = {}      # oude id -> (nieuwe id, naam, logo)
+    by_key = {}        # genormaliseerde naam -> nieuwe id (dubbele regio's samenvoegen)
+    progs = {}         # nieuwe id -> {start: element}
+    for url in cfg["sources"]:
+        try:
+            data = fetch(url)
+        except Exception as e:
+            print(f"  ! {url}: {e}", file=sys.stderr)
+            continue
+        root = ET.fromstring(data)
+        for ch in root.iter("channel"):
+            cid = ch.get("id") or ""
+            dn = ch.findtext("display-name") or ""
+            name = clean_name(cid, dn)
+            k = key(name)
+            if not k:
+                continue
+            preferred = "São.Paulo" in cid or "/" not in cid
+            if k in by_key:
+                nid = by_key[k]
+                # São Paulo (of zonder stad) gaat voor op andere regio's
+                if preferred and not channels.get(nid + "#pref"):
+                    channels[nid + "#pref"] = True
+                channels[cid] = (nid, name, None)
+                continue
+            nid = re.sub(r"[^A-Za-z0-9]", "", name) + "." + code
+            logo = ch.find("icon").get("src") if ch.find("icon") is not None else None
+            by_key[k] = nid
+            channels[cid] = (nid, name, logo)
+            if preferred:
+                channels[nid + "#pref"] = True
+        for p in root.iter("programme"):
+            m = channels.get(p.get("channel") or "")
+            if not m or isinstance(m, bool):
+                continue
+            st, sp = parse_time(p.get("start", "")), parse_time(p.get("stop", ""))
+            if not st or not sp or sp < t_from or st > t_to:
+                continue
+            slot = progs.setdefault(m[0], {})
+            k2 = p.get("start")
+            if k2 in slot:
+                continue
+            slot[k2] = (p.get("start"), p.get("stop"), p.findtext("title") or "", p.findtext("sub-title") or "",
+                        p.findtext("category") or "", (p.findtext("desc") or "").strip())
+    # Schrijven
+    out = ET.Element("tv", {"generator-info-name": "RoffaTV country EPG", "source-info-name": "epgshare01"})
+    names = {}
+    for cid, v in channels.items():
+        if isinstance(v, bool) or v[0] in names:
+            continue
+        names[v[0]] = v
+    n_prog = 0
+    for nid, (_, name, logo) in sorted(names.items(), key=lambda x: x[1][1].lower()):
+        if nid not in progs:
+            continue
+        c = ET.SubElement(out, "channel", {"id": nid})
+        ET.SubElement(c, "display-name").text = name
+        if logo:
+            ET.SubElement(c, "icon", {"src": logo})
+    for nid in sorted(progs):
+        for start in sorted(progs[nid]):
+            st, sp, title, sub, cat, desc = progs[nid][start]
+            e = ET.SubElement(out, "programme", {"channel": nid, "start": st, "stop": sp})
+            ET.SubElement(e, "title").text = title
+            if sub:
+                ET.SubElement(e, "sub-title").text = sub
+            if cat:
+                ET.SubElement(e, "category").text = cat
+            if desc:
+                ET.SubElement(e, "desc").text = desc if len(desc) <= DESC_MAX else desc[:DESC_MAX].rsplit(" ", 1)[0] + "…"
+            n_prog += 1
+    buf = io.BytesIO()
+    ET.ElementTree(out).write(buf, encoding="utf-8", xml_declaration=True)
+    raw = buf.getvalue()
+    path = f"epg/countries/{code}.xml.gz"
+    import os
+    os.makedirs("epg/countries", exist_ok=True)
+    with gzip.GzipFile(path, "wb", mtime=0) as g:
+        g.write(raw)
+    n_ch = sum(1 for nid in names if nid in progs)
+    print(f"{code}: {n_ch} zenders, {n_prog} programma's, {len(raw)/1e6:.1f} MB -> {os.path.getsize(path)/1e3:.0f} kB gz")
+    return {"name": cfg["name"], "url": RAW + path, "channels": n_ch, "programmes": n_prog,
+            "bytes": os.path.getsize(path), "updated": int(time.time()), "match": cfg["match"]}
+
+
+def main():
+    try:
+        catalog = json.load(open("roffatv/epg-catalog.json"))
+    except Exception:
+        catalog = {"version": 1, "countries": {}}
+    for code, cfg in COUNTRIES.items():
+        info = build(code, cfg)
+        if info["programmes"] >= 50:
+            catalog["countries"][code] = info
+        else:
+            print(f"::warning::{code}: te weinig programma's, catalogus niet bijgewerkt")
+    catalog["version"] = 1
+    catalog["updated"] = int(time.time())
+    json.dump(catalog, open("roffatv/epg-catalog.json", "w"), ensure_ascii=False, indent=1)
+
+
+if __name__ == "__main__":
+    main()

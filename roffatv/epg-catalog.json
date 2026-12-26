@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "countries": {
+  "br": {
+   "name": "Brasil",
+   "url": "https://raw.githubusercontent.com/anildooo/anildo-epg/main/epg/countries/br.xml.gz",
+   "channels": 177,
+   "programmes": 17131,
+   "bytes": 466279,
+   "updated": 1798281407,
+   "match": {
+    "prefixes": [
+     "BR",
+     "BRA",
+     "BRASIL",
+     "BRAZIL"
+    ],
+    "groups": [
+     "brasil",
+     "brazil",
+     "brasileir"
+    ],
+    "tvgSuffix": ".br"
+   }
+  }
+ },
+ "updated": 1798281407
+}

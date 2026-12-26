@@ -1,0 +1,33 @@
+name: RoffaTV gids per land
+
+# 1082: compacte gidsen per land (tools/country_epg.py) voor de RoffaTV-app.
+on:
+  schedule:
+    - cron: '35 4 * * *'   # dagelijks (UTC)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Gidsen per land maken
+        run: python3 tools/country_epg.py
+
+      - name: Committen
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add epg/countries roffatv/epg-catalog.json
+          git diff --cached --quiet || git commit -m "Gids per land $(date -u +%F)"
+          git pull --rebase -q || true
+          git push
