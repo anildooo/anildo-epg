@@ -57,6 +57,7 @@ def clean_name(cid, display):
     s = re.sub(r"^[^/]{2,40}/[A-Z]{2}(\.\.|\s+)", "", s)   # "São.Paulo/SP.." of "Belo Horizonte/MG "
     s = re.sub(r"\.(br|[a-z]{2})$", "", s)            # ".br"
     s = s.replace(".", " ").replace("³", "").strip()
+    s = re.sub(r"\s+(HD\s+)?\d{3,4}$", "", s)  # zendernummer achteraan ("Rai 1 HD 101" -> "Rai 1")
     s = re.sub(r"\s+(HD|FHD|UHD|4K|SD|H\.?265)(\s+\d)?$", lambda m: m.group(2) or "", s, flags=re.I)  # kwaliteit weg ("HBO HD 2" -> "HBO 2")
     s = re.sub(r"\s+", " ", s).strip()
     return s

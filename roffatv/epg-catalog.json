@@ -7,7 +7,7 @@
    "channels": 177,
    "programmes": 17059,
    "bytes": 464432,
-   "updated": 1798282638,
+   "updated": 1798282654,
    "match": {
     "prefixes": [
      "BR",
@@ -26,10 +26,10 @@
   "it": {
    "name": "Italia",
    "url": "https://raw.githubusercontent.com/anildooo/anildo-epg/main/epg/countries/it.xml.gz",
-   "channels": 142,
+   "channels": 129,
    "programmes": 14721,
-   "bytes": 709045,
-   "updated": 1798282639,
+   "bytes": 689084,
+   "updated": 1798282655,
    "match": {
     "prefixes": [
      "IT",
@@ -51,7 +51,7 @@
    "channels": 245,
    "programmes": 14193,
    "bytes": 948534,
-   "updated": 1798282641,
+   "updated": 1798282656,
    "match": {
     "prefixes": [
      "DE",
@@ -69,5 +69,5 @@
    }
   }
  },
- "updated": 1798282641
+ "updated": 1798282657
 }
