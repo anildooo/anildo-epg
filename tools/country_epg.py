@@ -99,6 +99,21 @@ def key(name):
     return re.sub(r"[^a-z0-9]", "", n)
 
 
+_PAREN = re.compile(r"\s*\((?:[a-z]{1,2}|\d{1,2}|alt|backup)\)")
+_CPREFIX = re.compile(r"^[a-z]{2,3}\s*[:|]\s*")
+_QUALITY = re.compile(r"\b(hd|fhd|uhd|4k|sd|hevc|h265|raw|fullhd|1080p?|720p?|2160p?)\b")
+
+
+def app_norm(name):
+    """Zelfde sleutel als EpgMatcher.norm in de app (1089: zendernamen per land in de catalogus)."""
+    n = unicodedata.normalize("NFD", name.lower().replace("ı", "i"))
+    n = "".join(c for c in n if unicodedata.category(c) != "Mn")
+    n = _PAREN.sub("", n)
+    n = _CPREFIX.sub("", n)
+    n = _QUALITY.sub("", n)
+    return re.sub(r"[^a-z0-9]", "", n)
+
+
 def parse_time(s):
     try:
         return datetime.strptime(s.strip()[:20], "%Y%m%d%H%M%S %z")
@@ -193,7 +208,8 @@ def build(code, cfg):
         g.write(raw)
     n_ch = sum(1 for nid in names if nid in progs)
     print(f"{code}: {n_ch} zenders, {n_prog} programma's, {len(raw)/1e6:.1f} MB -> {os.path.getsize(path)/1e3:.0f} kB gz")
-    return {"name": cfg["name"], "url": RAW + path, "channels": n_ch, "programmes": n_prog,
+    keys = sorted({app_norm(v[1]) for nid, v in names.items() if nid in progs} - {""})
+    return {"keys": keys, "name": cfg["name"], "url": RAW + path, "channels": n_ch, "programmes": n_prog,
             "bytes": os.path.getsize(path), "updated": int(time.time()), "match": cfg["match"]}
 
 
@@ -202,12 +218,21 @@ def main():
         catalog = json.load(open("roffatv/epg-catalog.json"))
     except Exception:
         catalog = {"version": 1, "countries": {}}
+    built = {}
     for code, cfg in COUNTRIES.items():
         info = build(code, cfg)
         if info["programmes"] >= 50:
-            catalog["countries"][code] = info
+            built[code] = info
         else:
             print(f"::warning::{code}: te weinig programma's, catalogus niet bijgewerkt")
+    # 1089: zendernamen per land, zonder namen die in meerdere landen voorkomen (Eurosport, Discovery …)
+    from collections import Counter
+    cnt = Counter(k for info in built.values() for k in set(info["keys"]))
+    for code, info in built.items():
+        keys = info.pop("keys")
+        info["names"] = [k for k in keys if cnt[k] == 1 and len(k) >= 3]
+        catalog["countries"][code] = info
+        print(f"  {code}: {len(info['names'])} unieke zendernamen")
     catalog["version"] = 1
     catalog["updated"] = int(time.time())
     json.dump(catalog, open("roffatv/epg-catalog.json", "w"), ensure_ascii=False, indent=1)
