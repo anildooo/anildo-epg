@@ -5,9 +5,9 @@
    "name": "Brasil",
    "url": "https://raw.githubusercontent.com/anildooo/anildo-epg/main/epg/countries/br.xml.gz",
    "channels": 177,
-   "programmes": 17059,
-   "bytes": 464432,
-   "updated": 1798282654,
+   "programmes": 17273,
+   "bytes": 464301,
+   "updated": 1798285727,
    "match": {
     "prefixes": [
      "BR",
@@ -27,9 +27,9 @@
    "name": "Italia",
    "url": "https://raw.githubusercontent.com/anildooo/anildo-epg/main/epg/countries/it.xml.gz",
    "channels": 129,
-   "programmes": 14721,
-   "bytes": 689084,
-   "updated": 1798282655,
+   "programmes": 14520,
+   "bytes": 680519,
+   "updated": 1798285728,
    "match": {
     "prefixes": [
      "IT",
@@ -49,9 +49,9 @@
    "name": "Deutschland",
    "url": "https://raw.githubusercontent.com/anildooo/anildo-epg/main/epg/countries/de.xml.gz",
    "channels": 245,
-   "programmes": 14193,
-   "bytes": 948534,
-   "updated": 1798282656,
+   "programmes": 14234,
+   "bytes": 951031,
+   "updated": 1798285730,
    "match": {
     "prefixes": [
      "DE",
@@ -67,7 +67,52 @@
     ],
     "tvgSuffix": ".de"
    }
+  },
+  "bg": {
+   "name": "България",
+   "url": "https://raw.githubusercontent.com/anildooo/anildo-epg/main/epg/countries/bg.xml.gz",
+   "channels": 52,
+   "programmes": 1927,
+   "bytes": 78915,
+   "updated": 1798285730,
+   "match": {
+    "prefixes": [
+     "BG",
+     "BUL",
+     "BULGARIA"
+    ],
+    "groups": [
+     "bulgaria",
+     "bulgar",
+     "българ"
+    ],
+    "tvgSuffix": ".bg"
+   }
+  },
+  "es": {
+   "name": "España",
+   "url": "https://raw.githubusercontent.com/anildooo/anildo-epg/main/epg/countries/es.xml.gz",
+   "channels": 239,
+   "programmes": 14550,
+   "bytes": 750730,
+   "updated": 1798285731,
+   "match": {
+    "prefixes": [
+     "ES",
+     "ESP",
+     "SPAIN",
+     "ESPANA",
+     "ESPAÑA"
+    ],
+    "groups": [
+     "spain",
+     "espana",
+     "españa",
+     "spanish"
+    ],
+    "tvgSuffix": ".es"
+   }
   }
  },
- "updated": 1798282657
+ "updated": 1798285731
 }

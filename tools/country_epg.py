@@ -38,6 +38,18 @@ COUNTRIES = {
         "days": 2,  # groot land: 2 dagen houdt het bestand klein
         "match": {"prefixes": ["DE", "GER", "DEU", "GERMANY", "DEUTSCHLAND"], "groups": ["deutsch", "germany", "german"], "tvgSuffix": ".de"},
     },
+    "bg": {
+        "name": "България",
+        "sources": ["https://epgshare01.online/epgshare01/epg_ripper_BG1.xml.gz"],
+        "days": 3,
+        "match": {"prefixes": ["BG", "BUL", "BULGARIA"], "groups": ["bulgaria", "bulgar", "българ"], "tvgSuffix": ".bg"},
+    },
+    "es": {
+        "name": "España",
+        "sources": ["https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz"],
+        "days": 2,
+        "match": {"prefixes": ["ES", "ESP", "SPAIN", "ESPANA", "ESPAÑA"], "groups": ["spain", "espana", "españa", "spanish"], "tvgSuffix": ".es"},
+    },
 }
 
 DESC_MAX = 220
