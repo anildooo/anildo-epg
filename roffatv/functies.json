@@ -3,6 +3,16 @@
   "updated": "2026-12-21",
   "changes": [
     {
+      "v": "1.1.031",
+      "date": "2026-12-28",
+      "nl": [
+        "Op app.roffatv.com kun je nu ook groepen van films en series verbergen of tonen, ook allemaal tegelijk."
+      ],
+      "en": [
+        "On app.roffatv.com you can now also hide or show movie and series groups, including all at once."
+      ]
+    },
+    {
       "v": "1.1.030",
       "date": "2026-12-27",
       "nl": [
