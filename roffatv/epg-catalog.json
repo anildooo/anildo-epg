@@ -4,10 +4,10 @@
   "br": {
    "name": "Brasil",
    "url": "https://raw.githubusercontent.com/anildooo/anildo-epg/main/epg/countries/br.xml.gz",
-   "channels": 176,
-   "programmes": 14696,
-   "bytes": 382625,
-   "updated": 1798370816,
+   "channels": 174,
+   "programmes": 13251,
+   "bytes": 305054,
+   "updated": 1798465213,
    "match": {
     "prefixes": [
      "BR",
@@ -33,7 +33,6 @@
     "bandnews",
     "bandsports",
     "bis",
-    "boavontadetv",
     "canal2",
     "canal21",
     "canalbrasil",
@@ -163,10 +162,10 @@
   "it": {
    "name": "Italia",
    "url": "https://raw.githubusercontent.com/anildooo/anildo-epg/main/epg/countries/it.xml.gz",
-   "channels": 127,
-   "programmes": 14553,
-   "bytes": 671382,
-   "updated": 1798370817,
+   "channels": 126,
+   "programmes": 14031,
+   "bytes": 618907,
+   "updated": 1798465214,
    "match": {
     "prefixes": [
      "IT",
@@ -253,7 +252,6 @@
     "skydocumentaries1",
     "skyinvestigation",
     "skyserie",
-    "skysport24",
     "skysportarena",
     "skysportcalcio",
     "skysportlegend",
@@ -276,10 +274,10 @@
   "de": {
    "name": "Deutschland",
    "url": "https://raw.githubusercontent.com/anildooo/anildo-epg/main/epg/countries/de.xml.gz",
-   "channels": 244,
-   "programmes": 14448,
-   "bytes": 941113,
-   "updated": 1798370819,
+   "channels": 245,
+   "programmes": 14756,
+   "bytes": 899873,
+   "updated": 1798465215,
    "match": {
     "prefixes": [
      "DE",
@@ -481,10 +479,10 @@
   "bg": {
    "name": "България",
    "url": "https://raw.githubusercontent.com/anildooo/anildo-epg/main/epg/countries/bg.xml.gz",
-   "channels": 121,
-   "programmes": 15109,
-   "bytes": 298898,
-   "updated": 1798370820,
+   "channels": 120,
+   "programmes": 14663,
+   "bytes": 275505,
+   "updated": 1798465216,
    "match": {
     "prefixes": [
      "BG",
@@ -568,7 +566,6 @@
     "thevoice",
     "thevoicetv",
     "tlcbalkans",
-    "tv1",
     "tv1bulgaria",
     "viasatexplorer",
     "viasatkino",
@@ -581,10 +578,10 @@
   "es": {
    "name": "España",
    "url": "https://raw.githubusercontent.com/anildooo/anildo-epg/main/epg/countries/es.xml.gz",
-   "channels": 239,
-   "programmes": 14392,
-   "bytes": 738143,
-   "updated": 1798370822,
+   "channels": 238,
+   "programmes": 14257,
+   "bytes": 709159,
+   "updated": 1798465217,
    "match": {
     "prefixes": [
      "ES",
@@ -774,6 +771,7 @@
     "stingrayclassica",
     "sundancetv",
     "sx333",
+    "tcm",
     "telecinco",
     "teledeporte",
     "teleelx",
@@ -807,10 +805,10 @@
   "pt": {
    "name": "Portugal",
    "url": "https://raw.githubusercontent.com/anildooo/anildo-epg/main/epg/countries/pt.xml.gz",
-   "channels": 163,
-   "programmes": 13872,
-   "bytes": 720004,
-   "updated": 1798370823,
+   "channels": 162,
+   "programmes": 13399,
+   "bytes": 670106,
+   "updated": 1798465219,
    "match": {
     "prefixes": [
      "PT",
@@ -860,7 +858,6 @@
     "mcmpop",
     "mcmtop",
     "mezzolive",
-    "motorvision",
     "mtvportugal",
     "newbrasil",
     "newsnow",
@@ -911,7 +908,7 @@
     "tve24h",
     "tvei",
     "tvgalicia",
-    "tviinternacional",
+    "tvi",
     "tvireality",
     "tvrinternacional",
     "tvzimbo",
@@ -924,9 +921,9 @@
    "name": "United Kingdom",
    "url": "https://raw.githubusercontent.com/anildooo/anildo-epg/main/epg/countries/uk.xml.gz",
    "channels": 372,
-   "programmes": 22282,
-   "bytes": 896664,
-   "updated": 1798370825,
+   "programmes": 22630,
+   "bytes": 885483,
+   "updated": 1798465220,
    "match": {
     "prefixes": [
      "UK",
@@ -1278,10 +1275,10 @@
   "tr": {
    "name": "Türkiye",
    "url": "https://raw.githubusercontent.com/anildooo/anildo-epg/main/epg/countries/tr.xml.gz",
-   "channels": 257,
-   "programmes": 30668,
-   "bytes": 816594,
-   "updated": 1798370828,
+   "channels": 255,
+   "programmes": 28642,
+   "bytes": 729852,
+   "updated": 1798465222,
    "match": {
     "prefixes": [
      "TR",
@@ -1356,7 +1353,6 @@
     "filmmuzikleri",
     "filmscreeninternational",
     "flashhaber",
-    "flashtv",
     "fmtv",
     "foxlife",
     "foxsports",
@@ -1409,7 +1405,6 @@
     "powerturk",
     "powertv",
     "retro",
-    "rtarabic",
     "russia24",
     "saudiquran",
     "sauditv1",
@@ -1501,5 +1496,5 @@
    ]
   }
  },
- "updated": 1798370828
+ "updated": 1798465223
 }
