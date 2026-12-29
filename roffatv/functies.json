@@ -3,6 +3,16 @@
   "updated": "2026-12-21",
   "changes": [
     {
+      "v": "1.1.032",
+      "date": "2026-12-29",
+      "nl": [
+        "Oplossing: de app kon vastlopen op het beginscherm terwijl films of series werden bijgewerkt."
+      ],
+      "en": [
+        "Fix: the app could freeze on the home screen while movies or series were being updated."
+      ]
+    },
+    {
       "v": "1.1.031",
       "date": "2026-12-28",
       "nl": [
