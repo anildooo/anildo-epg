@@ -3,6 +3,16 @@
   "updated": "2026-12-21",
   "changes": [
     {
+      "v": "1.1.035",
+      "date": "2026-12-30",
+      "nl": [
+        "Bij een lage banner staan de app-logo's nu net boven de knop, en het titellogo bij Films en Series is weer zichtbaar."
+      ],
+      "en": [
+        "With a low banner the app logos now sit just above the button, and the title logo for Movies and Series is visible again."
+      ]
+    },
+    {
       "v": "1.1.034",
       "date": "2026-12-30",
       "nl": [
