@@ -3,6 +3,18 @@
   "updated": "2026-12-21",
   "changes": [
     {
+      "v": "1.1.036",
+      "date": "2026-12-30",
+      "nl": [
+        "Alle banners op het beginscherm gebruiken nu dezelfde maten voor icoon, titel en tekst, ook bij een lage banner.",
+        "Opnames heeft een eigen icoon in de banner gekregen."
+      ],
+      "en": [
+        "All home screen banners now use the same sizes for icon, title and text, also with a low banner.",
+        "Recordings now has its own icon in the banner."
+      ]
+    },
+    {
       "v": "1.1.035",
       "date": "2026-12-30",
       "nl": [
