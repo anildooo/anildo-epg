@@ -3,6 +3,16 @@
   "updated": "2026-12-21",
   "changes": [
     {
+      "v": "1.1.037",
+      "date": "2026-12-31",
+      "nl": [
+        "Zonder wedstrijden volgt de banner weer je instelling: de RoffaTV-banner of het stadion, nu met het RoffaTV-logo, gloed en animatie."
+      ],
+      "en": [
+        "Without matches the banner follows your setting again: the RoffaTV banner or the stadium, now with the RoffaTV logo, glow and animation."
+      ]
+    },
+    {
       "v": "1.1.036",
       "date": "2026-12-30",
       "nl": [
