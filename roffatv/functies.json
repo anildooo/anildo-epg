@@ -3,6 +3,16 @@
   "updated": "2026-12-21",
   "changes": [
     {
+      "v": "1.1.041",
+      "date": "2026-12-31",
+      "nl": [
+        "Favorieten: heb je meerdere versies van dezelfde zender als favoriet, dan staat die zender nu één keer in de lijst, in de beste versie."
+      ],
+      "en": [
+        "Favourites: if several versions of the same channel are favourites, the channel now appears once, in the best version."
+      ]
+    },
+    {
       "v": "1.1.040",
       "date": "2026-12-31",
       "nl": [
