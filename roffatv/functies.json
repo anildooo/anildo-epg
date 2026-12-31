@@ -3,6 +3,18 @@
   "updated": "2026-12-21",
   "changes": [
     {
+      "v": "1.1.038",
+      "date": "2026-12-31",
+      "nl": [
+        "Nieuwe RoffaTV-banner als er geen wedstrijden zijn: het voetbalstadion met het RoffaTV-logo.",
+        "Minder geheugengebruik op toestellen met weinig geheugen, zodat de app daar niet meer vastloopt bij grote zenderlijsten."
+      ],
+      "en": [
+        "New RoffaTV banner when there are no matches: the football stadium with the RoffaTV logo.",
+        "Less memory use on devices with little memory, so the app no longer crashes there with large channel lists."
+      ]
+    },
+    {
       "v": "1.1.037",
       "date": "2026-12-31",
       "nl": [
