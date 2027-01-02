@@ -3,6 +3,20 @@
   "updated": "2026-12-21",
   "changes": [
     {
+      "v": "1.1.043",
+      "date": "2027-01-02",
+      "nl": [
+        "De banner toont nu altijd de eerstvolgende wedstrijd van je favoriete teams, ook als die verder dan een week weg is.",
+        "Nieuwe instelling Logovoorkeur: kies of logo's van tv-logos (GitHub), de gids of je playlist voorrang krijgen. Eigen logo's gaan altijd voor.",
+        "Een logo dat je op de website kiest, is nu ook op het beginscherm zichtbaar."
+      ],
+      "en": [
+        "The banner now always shows the next match of your favourite teams, even if it is more than a week away.",
+        "New Logo preference setting: choose whether logos from tv-logos (GitHub), the guide or your playlist come first. Your own logos always come first.",
+        "A logo you pick on the website now also shows on the home screen."
+      ]
+    },
+    {
       "v": "1.1.042",
       "date": "2026-12-31",
       "nl": [
