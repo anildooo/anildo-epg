@@ -4,10 +4,10 @@
   "br": {
    "name": "Brasil",
    "url": "https://raw.githubusercontent.com/anildooo/anildo-epg/main/epg/countries/br.xml.gz",
-   "channels": 176,
-   "programmes": 15117,
-   "bytes": 404142,
-   "updated": 1798808996,
+   "channels": 175,
+   "programmes": 13905,
+   "bytes": 353009,
+   "updated": 1798890339,
    "match": {
     "prefixes": [
      "BR",
@@ -164,9 +164,9 @@
    "name": "Italia",
    "url": "https://raw.githubusercontent.com/anildooo/anildo-epg/main/epg/countries/it.xml.gz",
    "channels": 129,
-   "programmes": 14111,
-   "bytes": 654528,
-   "updated": 1798808997,
+   "programmes": 14392,
+   "bytes": 676292,
+   "updated": 1798890340,
    "match": {
     "prefixes": [
      "IT",
@@ -277,10 +277,10 @@
   "de": {
    "name": "Deutschland",
    "url": "https://raw.githubusercontent.com/anildooo/anildo-epg/main/epg/countries/de.xml.gz",
-   "channels": 242,
-   "programmes": 14229,
-   "bytes": 908898,
-   "updated": 1798808998,
+   "channels": 243,
+   "programmes": 14284,
+   "bytes": 921934,
+   "updated": 1798890342,
    "match": {
     "prefixes": [
      "DE",
@@ -481,10 +481,10 @@
   "bg": {
    "name": "България",
    "url": "https://raw.githubusercontent.com/anildooo/anildo-epg/main/epg/countries/bg.xml.gz",
-   "channels": 119,
-   "programmes": 13415,
-   "bytes": 248575,
-   "updated": 1798808999,
+   "channels": 116,
+   "programmes": 12650,
+   "bytes": 212326,
+   "updated": 1798890343,
    "match": {
     "prefixes": [
      "BG",
@@ -538,7 +538,6 @@
     "filmboxextra",
     "filmboxstars",
     "hbo3",
-    "hbocomedy",
     "historybulgaria",
     "kanal3",
     "kanal4",
@@ -580,10 +579,10 @@
   "es": {
    "name": "España",
    "url": "https://raw.githubusercontent.com/anildooo/anildo-epg/main/epg/countries/es.xml.gz",
-   "channels": 240,
-   "programmes": 14430,
-   "bytes": 742339,
-   "updated": 1798809000,
+   "channels": 239,
+   "programmes": 14471,
+   "bytes": 747644,
+   "updated": 1798890344,
    "match": {
     "prefixes": [
      "ES",
@@ -754,7 +753,6 @@
     "nova",
     "nuestratele",
     "odisea",
-    "ondaalgecirastv",
     "ondacadiz",
     "originalesporm",
     "pirineustv",
@@ -809,9 +807,9 @@
    "name": "Portugal",
    "url": "https://raw.githubusercontent.com/anildooo/anildo-epg/main/epg/countries/pt.xml.gz",
    "channels": 163,
-   "programmes": 13081,
-   "bytes": 688728,
-   "updated": 1798809000,
+   "programmes": 13460,
+   "bytes": 714033,
+   "updated": 1798890346,
    "match": {
     "prefixes": [
      "PT",
@@ -862,7 +860,6 @@
     "mcmpop",
     "mcmtop",
     "mezzolive",
-    "motorvision",
     "mtvportugal",
     "newbrasil",
     "newsnow",
@@ -926,9 +923,9 @@
    "name": "United Kingdom",
    "url": "https://raw.githubusercontent.com/anildooo/anildo-epg/main/epg/countries/uk.xml.gz",
    "channels": 372,
-   "programmes": 22069,
-   "bytes": 888568,
-   "updated": 1798809002,
+   "programmes": 21962,
+   "bytes": 893359,
+   "updated": 1798890348,
    "match": {
     "prefixes": [
      "UK",
@@ -1281,9 +1278,9 @@
    "name": "Türkiye",
    "url": "https://raw.githubusercontent.com/anildooo/anildo-epg/main/epg/countries/tr.xml.gz",
    "channels": 203,
-   "programmes": 25008,
-   "bytes": 646540,
-   "updated": 1798809003,
+   "programmes": 25518,
+   "bytes": 666263,
+   "updated": 1798890350,
    "match": {
     "prefixes": [
      "TR",
@@ -1323,6 +1320,7 @@
     "bikanal",
     "bizimevtv",
     "bloomberght",
+    "bloombergtv",
     "brt1",
     "brt2",
     "cgtn9documentary",
@@ -1344,6 +1342,7 @@
     "fbtv",
     "fenerbahcetv",
     "fightbox",
+    "filmbox",
     "flashhaber",
     "fmtv",
     "foxlife",
@@ -1457,5 +1456,5 @@
    ]
   }
  },
- "updated": 1798809003
+ "updated": 1798890350
 }
